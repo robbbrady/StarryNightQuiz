@@ -1,0 +1,3426 @@
+[
+ {
+  "id": "c001",
+  "category": "Constellations",
+  "topic": "Names & meanings",
+  "question": "What does the name Gemini mean?",
+  "choices": [
+   "The twins",
+   "The crab",
+   "The hunter",
+   "The swan"
+  ],
+  "answerIndex": 0,
+  "explanation": "Gemini is Latin for twins. The twins are Castor and Pollux, and their two bright stars carry the same names.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c002",
+  "category": "Constellations",
+  "topic": "Names & meanings",
+  "question": "Which constellation represents a bull?",
+  "choices": [
+   "Taurus",
+   "Leo",
+   "Draco",
+   "Cygnus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Taurus is Latin for bull. Its red eye is the star Aldebaran.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c003",
+  "category": "Constellations",
+  "topic": "Names & meanings",
+  "question": "Leo is the Latin word for which animal?",
+  "choices": [
+   "Lion",
+   "Leopard",
+   "Lynx",
+   "Lamb"
+  ],
+  "answerIndex": 0,
+  "explanation": "Leo the Lion is a spring constellation. Its brightest star is Regulus.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c004",
+  "category": "Constellations",
+  "topic": "Names & meanings",
+  "question": "What does Draco represent?",
+  "choices": [
+   "A dragon",
+   "A dolphin",
+   "A dog",
+   "A deer"
+  ],
+  "answerIndex": 0,
+  "explanation": "Draco is Latin for dragon. It winds between the Big Dipper and the Little Dipper.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c005",
+  "category": "Constellations",
+  "topic": "Names & meanings",
+  "question": "What does Cygnus represent?",
+  "choices": [
+   "A swan",
+   "A goose",
+   "An eagle",
+   "A crane"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cygnus is Latin for swan. Its stars also form the Northern Cross.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c006",
+  "category": "Constellations",
+  "topic": "Names & meanings",
+  "question": "What do Ursa Major and Ursa Minor mean?",
+  "choices": [
+   "Great Bear and Little Bear",
+   "Big Wolf and Small Wolf",
+   "Great Lion and Little Lion",
+   "Big Dipper and Little Dipper"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ursa is Latin for bear. The Big and Little Dippers are shapes INSIDE the two bears, not their names.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c007",
+  "category": "Constellations",
+  "topic": "Names & meanings",
+  "question": "Canis Major means what in Latin?",
+  "choices": [
+   "Greater dog",
+   "Greater wolf",
+   "Great hunter",
+   "Big cat"
+  ],
+  "answerIndex": 0,
+  "explanation": "Canis Major is Orion's big hunting dog. Its star Sirius is the brightest star in the night sky.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c008",
+  "category": "Constellations",
+  "topic": "Names & meanings",
+  "question": "Boötes is often called what?",
+  "choices": [
+   "The Herdsman",
+   "The Fisherman",
+   "The Archer",
+   "The Shepherd King"
+  ],
+  "answerIndex": 0,
+  "explanation": "The name comes from a Greek word for ox-driver or herdsman. Its brightest star is Arcturus.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c009",
+  "category": "Constellations",
+  "topic": "Names & meanings",
+  "question": "Virgo represents a:",
+  "choices": [
+   "Maiden",
+   "Queen",
+   "Huntress",
+   "Warrior"
+  ],
+  "answerIndex": 0,
+  "explanation": "Virgo means virgin or maiden in Latin. Its bright star is Spica.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c010",
+  "category": "Constellations",
+  "topic": "Names & meanings",
+  "question": "Scorpius is the:",
+  "choices": [
+   "Scorpion",
+   "Spider",
+   "Lobster",
+   "Snake"
+  ],
+  "answerIndex": 0,
+  "explanation": "In the Greek story the scorpion was sent to defeat Orion the hunter.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c011",
+  "category": "Constellations",
+  "topic": "Names & meanings",
+  "question": "Which constellation represents a hero kneeling on one knee?",
+  "choices": [
+   "Hercules",
+   "Orion",
+   "Boötes",
+   "Cepheus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hercules was the Greek hero famous for his twelve labors. His body is the four-star Keystone.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c012",
+  "category": "Constellations",
+  "topic": "Names & meanings",
+  "question": "Andromeda in Greek myth was a:",
+  "choices": [
+   "Princess chained to a rock",
+   "Goddess of the Moon",
+   "Warrior queen",
+   "Sea nymph who played the harp"
+  ],
+  "answerIndex": 0,
+  "explanation": "She was the daughter of Cassiopeia and Cepheus. Perseus rescued her.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c013",
+  "category": "Constellations",
+  "topic": "Names & meanings",
+  "question": "Orion is known as a:",
+  "choices": [
+   "Hunter",
+   "Fisherman",
+   "Farmer",
+   "Sailor"
+  ],
+  "answerIndex": 0,
+  "explanation": "Orion the Hunter has a bright three-star belt. His two dogs are Canis Major and Canis Minor.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c014",
+  "category": "Constellations",
+  "topic": "Names & meanings",
+  "question": "Cassiopeia, in the myth, was a:",
+  "choices": [
+   "Vain queen",
+   "Brave warrior",
+   "Shy princess",
+   "Wise goddess"
+  ],
+  "answerIndex": 0,
+  "explanation": "She bragged about her beauty, and the gods placed her in the sky in her chair.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c015",
+  "category": "Constellations",
+  "topic": "Names & meanings",
+  "question": "Cepheus in the myth was:",
+  "choices": [
+   "A king, husband of Cassiopeia",
+   "A giant, brother of Orion",
+   "A hunter, rival of Orion",
+   "A god of the sea"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cepheus was king of Aethiopia, father of Andromeda and husband of Cassiopeia.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c016",
+  "category": "Constellations",
+  "topic": "Myths & neighbors",
+  "question": "Which constellation was sent to defeat Orion?",
+  "choices": [
+   "Scorpius",
+   "Taurus",
+   "Draco",
+   "Leo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Because of this myth, Orion and Scorpius are on opposite sides of the sky. When one rises, the other sets.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c017",
+  "category": "Constellations",
+  "topic": "Myths & neighbors",
+  "question": "Canis Major and Canis Minor are the hunting dogs of:",
+  "choices": [
+   "Orion",
+   "Hercules",
+   "Boötes",
+   "Perseus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both dogs follow Orion across the winter sky.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c018",
+  "category": "Constellations",
+  "topic": "Myths & neighbors",
+  "question": "Which family group is all in the same part of the sky?",
+  "choices": [
+   "Cassiopeia, Cepheus and Andromeda",
+   "Orion, Leo and Virgo",
+   "Draco, Scorpius and Gemini",
+   "Taurus, Cygnus and Boötes"
+  ],
+  "answerIndex": 0,
+  "explanation": "The king, queen and princess of the myth sit near each other in the autumn sky.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c019",
+  "category": "Constellations",
+  "topic": "Myths & neighbors",
+  "question": "Which constellation on the 2026 list is the swan?",
+  "choices": [
+   "Cygnus",
+   "Aquila",
+   "Lyra",
+   "Pegasus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cygnus is the swan. Aquila (eagle), Lyra (harp) and Pegasus (winged horse) are not on the 2026 list.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c020",
+  "category": "Constellations",
+  "topic": "Myths & neighbors",
+  "question": "Draco's mythical dragon is often named:",
+  "choices": [
+   "Ladon",
+   "Python",
+   "Smaug",
+   "Hydra"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ladon guarded the golden apples that Hercules had to fetch. Hercules is the constellation right next to Draco.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c021",
+  "category": "Constellations",
+  "topic": "Constellation + star",
+  "question": "Which star is in Taurus and marks the bull's red eye?",
+  "choices": [
+   "Aldebaran",
+   "Antares",
+   "Regulus",
+   "Capella"
+  ],
+  "answerIndex": 0,
+  "explanation": "Aldebaran is an orange-red giant star. It sits in front of the V-shaped Hyades cluster.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c022",
+  "category": "Constellations",
+  "topic": "Constellation + star",
+  "question": "Which two stars are the twins of Gemini?",
+  "choices": [
+   "Castor and Pollux",
+   "Rigel and Betelgeuse",
+   "Dubhe and Merak",
+   "Deneb and Albireo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Castor and Pollux are the bright heads of the twins.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c023",
+  "category": "Constellations",
+  "topic": "Constellation + star",
+  "question": "Which constellation contains the star Antares?",
+  "choices": [
+   "Scorpius",
+   "Orion",
+   "Leo",
+   "Virgo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Antares is the red heart of the scorpion. Its name means rival of Mars because it is also red.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c024",
+  "category": "Constellations",
+  "topic": "Constellation + star",
+  "question": "Which constellation contains Spica?",
+  "choices": [
+   "Virgo",
+   "Leo",
+   "Boötes",
+   "Gemini"
+  ],
+  "answerIndex": 0,
+  "explanation": "Spica is the brightest star of Virgo, a hot blue-white star.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c025",
+  "category": "Constellations",
+  "topic": "Constellation + star",
+  "question": "Which bright star is in Boötes?",
+  "choices": [
+   "Arcturus",
+   "Vega",
+   "Sirius",
+   "Spica"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arcturus is an orange giant and one of the brightest stars in the whole sky.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c026",
+  "category": "Constellations",
+  "topic": "Constellation + star",
+  "question": "Which constellation contains Sirius, the brightest star in the night sky?",
+  "choices": [
+   "Canis Major",
+   "Canis Minor",
+   "Orion",
+   "Gemini"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sirius is called the Dog Star. Procyon, in Canis Minor, is a different star.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c027",
+  "category": "Constellations",
+  "topic": "Constellation + star",
+  "question": "Which constellation contains Betelgeuse and Rigel?",
+  "choices": [
+   "Orion",
+   "Taurus",
+   "Gemini",
+   "Canis Major"
+  ],
+  "answerIndex": 0,
+  "explanation": "Betelgeuse marks Orion's shoulder and Rigel marks his foot.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c028",
+  "category": "Constellations",
+  "topic": "Constellation + star",
+  "question": "Which star is the bright end of the Little Dipper's handle?",
+  "choices": [
+   "Polaris",
+   "Vega",
+   "Dubhe",
+   "Sirius"
+  ],
+  "answerIndex": 0,
+  "explanation": "Polaris is the North Star at the tip of the Little Dipper's handle in Ursa Minor.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c029",
+  "category": "Constellations",
+  "topic": "Constellation + star",
+  "question": "Deneb is the brightest star of which constellation?",
+  "choices": [
+   "Cygnus",
+   "Lyra",
+   "Aquila",
+   "Cepheus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Deneb marks the tail of the swan and the top of the Northern Cross.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c030",
+  "category": "Constellations",
+  "topic": "Constellation + star",
+  "question": "Which star is a bright part of Leo?",
+  "choices": [
+   "Regulus",
+   "Rigel",
+   "Castor",
+   "Spica"
+  ],
+  "answerIndex": 0,
+  "explanation": "Regulus is the heart of the lion, at the bottom of the backward question mark shape called the Sickle.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c031",
+  "category": "Constellations",
+  "topic": "Constellation + star",
+  "question": "Kornephoros is a star in which constellation?",
+  "choices": [
+   "Hercules",
+   "Andromeda",
+   "Cepheus",
+   "Draco"
+  ],
+  "answerIndex": 0,
+  "explanation": "Kornephoros means club-bearer, and it is the brightest star in Hercules.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c032",
+  "category": "Constellations",
+  "topic": "Constellation + star",
+  "question": "Which star in Cygnus is a beautiful gold-and-blue double star in a telescope?",
+  "choices": [
+   "Albireo",
+   "Deneb",
+   "Sadr",
+   "Polaris"
+  ],
+  "answerIndex": 0,
+  "explanation": "Albireo marks the head of the swan, or the foot of the Northern Cross.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c033",
+  "category": "Constellations",
+  "topic": "Finding constellations",
+  "question": "How do you use the Big Dipper to find Polaris?",
+  "choices": [
+   "Follow the two stars at the end of the bowl (Dubhe and Merak) upward",
+   "Follow the handle straight down to the horizon",
+   "Draw a line from the middle of the handle outward",
+   "Follow the three stars of the handle upward"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dubhe and Merak are called the Pointer Stars. They point to Polaris, the North Star.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c034",
+  "category": "Constellations",
+  "topic": "Finding constellations",
+  "question": "\"Arc to Arcturus\" means follow the:",
+  "choices": [
+   "Curve of the Big Dipper's handle",
+   "Pointer stars of the bowl",
+   "Belt of Orion",
+   "Tail of Scorpius"
+  ],
+  "answerIndex": 0,
+  "explanation": "Then \"speed on to Spica\" to find Virgo's bright star.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c035",
+  "category": "Constellations",
+  "topic": "Finding constellations",
+  "question": "Orion's three-star belt points toward which two bright stars?",
+  "choices": [
+   "Sirius (down) and Aldebaran (up)",
+   "Antares (left) and Spica (right) low down",
+   "Castor and Pollux (both straight up)",
+   "Vega and Deneb (both low in the north)"
+  ],
+  "answerIndex": 0,
+  "explanation": "Follow the belt down-left to Sirius, and up-right to Aldebaran in Taurus.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c036",
+  "category": "Constellations",
+  "topic": "Finding constellations",
+  "question": "Cassiopeia looks like the letter:",
+  "choices": [
+   "W or M",
+   "S",
+   "Z",
+   "T"
+  ],
+  "answerIndex": 0,
+  "explanation": "It flips between a W and an M as it circles the North Star.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c037",
+  "category": "Constellations",
+  "topic": "Finding constellations",
+  "question": "Where is Cassiopeia compared with the Big Dipper?",
+  "choices": [
+   "On the opposite side of Polaris",
+   "Next to the Big Dipper's handle",
+   "Between Orion and Taurus",
+   "Near the southern horizon"
+  ],
+  "answerIndex": 0,
+  "explanation": "The two circle Polaris, always about half a turn apart.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c038",
+  "category": "Constellations",
+  "topic": "Finding constellations",
+  "question": "Where is Draco in the sky?",
+  "choices": [
+   "Winding between the Big and Little Dippers",
+   "Just below Orion's belt in the winter sky",
+   "Right next to the Pleiades in Taurus",
+   "Along the southern horizon in summer"
+  ],
+  "answerIndex": 0,
+  "explanation": "The dragon's tail starts between the two Dippers and curls around the Little Dipper.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c039",
+  "category": "Constellations",
+  "topic": "Finding constellations",
+  "question": "The Big Dipper is best described as:",
+  "choices": [
+   "An asterism (star pattern) inside Ursa Major",
+   "A full constellation all by itself",
+   "A star cluster like the Pleiades",
+   "A small galaxy near Andromeda"
+  ],
+  "answerIndex": 0,
+  "explanation": "An asterism is an easy-to-see pattern. The whole constellation of Ursa Major is much bigger.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c040",
+  "category": "Constellations",
+  "topic": "Finding constellations",
+  "question": "The Little Dipper is part of which constellation?",
+  "choices": [
+   "Ursa Minor",
+   "Ursa Major",
+   "Draco",
+   "Cepheus"
+  ],
+  "answerIndex": 0,
+  "explanation": "The handle's end is Polaris.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c041",
+  "category": "Constellations",
+  "topic": "Finding constellations",
+  "question": "Cygnus is also known by what cross shape?",
+  "choices": [
+   "The Northern Cross",
+   "The Southern Cross",
+   "The Summer Triangle",
+   "The Great Square"
+  ],
+  "answerIndex": 0,
+  "explanation": "The long line is the swan's body and neck. The short line is its wings.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c042",
+  "category": "Constellations",
+  "topic": "Finding constellations",
+  "question": "Which constellation has a four-star \"Keystone\" shape?",
+  "choices": [
+   "Hercules",
+   "Leo",
+   "Cepheus",
+   "Virgo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Look for the keystone between Vega and Arcturus on summer evenings.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c043",
+  "category": "Constellations",
+  "topic": "Finding constellations",
+  "question": "The pattern called the Sickle (a backward question mark) belongs to:",
+  "choices": [
+   "Leo",
+   "Scorpius",
+   "Taurus",
+   "Boötes"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Sickle forms the lion's head and chest, ending at Regulus.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c044",
+  "category": "Constellations",
+  "topic": "Finding constellations",
+  "question": "Cepheus is shaped like a:",
+  "choices": [
+   "House with a pointed roof",
+   "Cross",
+   "Letter W",
+   "Kite with a long tail"
+  ],
+  "answerIndex": 0,
+  "explanation": "It looks like a child's drawing of a house, near Cassiopeia.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c045",
+  "category": "Constellations",
+  "topic": "Seasons of the sky",
+  "question": "Which constellation is best seen on winter evenings?",
+  "choices": [
+   "Orion",
+   "Scorpius",
+   "Hercules",
+   "Cygnus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Orion is high in the south in January evenings.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c046",
+  "category": "Constellations",
+  "topic": "Seasons of the sky",
+  "question": "Which constellation is a summer favorite in Georgia, low in the south?",
+  "choices": [
+   "Scorpius",
+   "Gemini",
+   "Taurus",
+   "Canis Major"
+  ],
+  "answerIndex": 0,
+  "explanation": "Scorpius never gets very high from the northern US, so look low in the south.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c047",
+  "category": "Constellations",
+  "topic": "Seasons of the sky",
+  "question": "Which group is best seen on spring evenings?",
+  "choices": [
+   "Leo, Boötes and Virgo",
+   "Orion, Taurus and Gemini",
+   "Scorpius, Hercules and Cygnus",
+   "Cassiopeia, Cepheus and Andromeda"
+  ],
+  "answerIndex": 0,
+  "explanation": "Spring is the season of the lion, the herdsman and the maiden.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c048",
+  "category": "Constellations",
+  "topic": "Seasons of the sky",
+  "question": "Which group is best seen on autumn evenings?",
+  "choices": [
+   "Andromeda, Cassiopeia and Cepheus",
+   "Leo, Virgo and Boötes",
+   "Orion, Gemini and Taurus",
+   "Scorpius, Hercules and Draco"
+  ],
+  "answerIndex": 0,
+  "explanation": "The royal family of Greek myth rides high in the autumn sky.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c049",
+  "category": "Constellations",
+  "topic": "Seasons of the sky",
+  "question": "Which constellations are CIRCUMPOLAR (they circle Polaris and are visible nearly all year) in the northern US?",
+  "choices": [
+   "Ursa Major, Ursa Minor, Cassiopeia and Draco",
+   "Orion, Taurus, Gemini and Leo",
+   "Scorpius, Virgo, Hercules and Leo",
+   "Canis Major, Orion, Taurus and Gemini"
+  ],
+  "answerIndex": 0,
+  "explanation": "They circle Polaris, so you can find them most nights of the year. Cepheus is circumpolar too, and parts of some may dip near the horizon from Georgia.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c050",
+  "category": "Constellations",
+  "topic": "Seasons of the sky",
+  "question": "Why do different constellations show in different seasons?",
+  "choices": [
+   "Earth orbits the Sun, so we face different parts of the sky at night",
+   "The stars orbit around the Sun each year",
+   "The stars switch on and off in a cycle",
+   "The Moon blocks different stars in each season"
+  ],
+  "answerIndex": 0,
+  "explanation": "As Earth goes around the Sun, the night side faces a different direction each month.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c051",
+  "category": "Constellations",
+  "topic": "Seasons of the sky",
+  "question": "Which two constellations are NEVER up at the same time?",
+  "choices": [
+   "Orion and Scorpius",
+   "Orion and Taurus",
+   "Leo and Virgo",
+   "Gemini and Canis Major"
+  ],
+  "answerIndex": 0,
+  "explanation": "They are on opposite sides of the sky, just like in the myth.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c052",
+  "category": "Constellations",
+  "topic": "Seasons of the sky",
+  "question": "Which constellation is best seen on summer evenings, almost straight overhead?",
+  "choices": [
+   "Cygnus",
+   "Taurus",
+   "Canis Major",
+   "Gemini"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cygnus and the Summer Triangle ride high in the summer sky.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c053",
+  "category": "Constellations",
+  "topic": "Seasons of the sky",
+  "question": "Which constellation is best seen in winter and has the star Sirius?",
+  "choices": [
+   "Canis Major",
+   "Boötes",
+   "Hercules",
+   "Virgo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Canis Major is up on winter evenings, following Orion.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c054",
+  "category": "Stars & Deep-Sky",
+  "topic": "Brightness & color",
+  "question": "Which star is the brightest in the night sky?",
+  "choices": [
+   "Sirius",
+   "Polaris",
+   "Betelgeuse",
+   "Arcturus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sirius is only about 8.6 light-years away, which helps it look so bright. Polaris is not especially bright.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c055",
+  "category": "Stars & Deep-Sky",
+  "topic": "Brightness & color",
+  "question": "Polaris is famous because it:",
+  "choices": [
+   "Stays almost still in the sky, close to due north",
+   "Is the brightest star in the whole sky",
+   "Is the closest star to our Sun",
+   "Moves across the sky faster than the others"
+  ],
+  "answerIndex": 0,
+  "explanation": "Polaris sits almost exactly above Earth's North Pole. All the other stars appear to circle around it.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c056",
+  "category": "Stars & Deep-Sky",
+  "topic": "Brightness & color",
+  "question": "What does a star's COLOR tell you?",
+  "choices": [
+   "Its surface temperature",
+   "Its age only",
+   "Its distance",
+   "Its speed"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blue stars are hottest, white and yellow are medium, orange and red are cooler.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c057",
+  "category": "Stars & Deep-Sky",
+  "topic": "Brightness & color",
+  "question": "Betelgeuse looks red-orange. Rigel looks blue-white. Which is hotter?",
+  "choices": [
+   "Rigel",
+   "Betelgeuse",
+   "They are the same",
+   "It depends on the month"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blue-white stars are hotter than red ones. Both are in Orion.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c058",
+  "category": "Stars & Deep-Sky",
+  "topic": "Brightness & color",
+  "question": "Which is a red supergiant star?",
+  "choices": [
+   "Betelgeuse",
+   "Rigel",
+   "Sirius",
+   "Spica"
+  ],
+  "answerIndex": 0,
+  "explanation": "Betelgeuse is huge and cool. Antares, in Scorpius, is another red supergiant.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c059",
+  "category": "Stars & Deep-Sky",
+  "topic": "Brightness & color",
+  "question": "Which star is orange-red and sits in front of the V of Taurus?",
+  "choices": [
+   "Aldebaran",
+   "Regulus",
+   "Procyon",
+   "Capella"
+  ],
+  "answerIndex": 0,
+  "explanation": "Aldebaran is not part of the Hyades. It only appears in front of them.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c060",
+  "category": "Stars & Deep-Sky",
+  "topic": "Deep-sky objects",
+  "question": "Which deep-sky object is in Orion's sword?",
+  "choices": [
+   "The Orion Nebula (M42)",
+   "The Pleiades (M45)",
+   "The Andromeda Galaxy (M31)",
+   "The Hercules Cluster (M13)"
+  ],
+  "answerIndex": 0,
+  "explanation": "M42 is a glowing cloud where new stars are being born. You can see it as a fuzzy star without a telescope.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c061",
+  "category": "Stars & Deep-Sky",
+  "topic": "Deep-sky objects",
+  "question": "The Pleiades (the Seven Sisters) are a:",
+  "choices": [
+   "Star cluster in Taurus",
+   "Galaxy in Andromeda",
+   "Nebula in Orion",
+   "Comet in Gemini"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Pleiades (M45) is an open cluster of young blue stars.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c062",
+  "category": "Stars & Deep-Sky",
+  "topic": "Deep-sky objects",
+  "question": "The Andromeda Galaxy is also called:",
+  "choices": [
+   "M31",
+   "M13",
+   "M42",
+   "M45"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is the closest large galaxy to the Milky Way, about 2.5 million light-years away.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c063",
+  "category": "Stars & Deep-Sky",
+  "topic": "Deep-sky objects",
+  "question": "The Hercules Cluster is known as:",
+  "choices": [
+   "M13",
+   "M31",
+   "M42",
+   "M45"
+  ],
+  "answerIndex": 0,
+  "explanation": "M13 is a globular cluster, a ball of hundreds of thousands of stars.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c064",
+  "category": "Stars & Deep-Sky",
+  "topic": "Deep-sky objects",
+  "question": "The Andromeda Galaxy is what type of object?",
+  "choices": [
+   "A spiral galaxy",
+   "A nebula in our galaxy",
+   "A globular cluster",
+   "A single giant star"
+  ],
+  "answerIndex": 0,
+  "explanation": "It contains about a trillion stars. In the sky it looks like a fuzzy smudge.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c065",
+  "category": "Stars & Deep-Sky",
+  "topic": "Deep-sky objects",
+  "question": "What is a nebula?",
+  "choices": [
+   "A cloud of gas and dust in space",
+   "A group of galaxies",
+   "A planet's atmosphere",
+   "A bright comet tail"
+  ],
+  "answerIndex": 0,
+  "explanation": "Some nebulae, like M42, are nurseries where stars form.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c066",
+  "category": "Stars & Deep-Sky",
+  "topic": "Deep-sky objects",
+  "question": "What is a galaxy?",
+  "choices": [
+   "A huge collection of stars, gas and dust held together by gravity",
+   "A single very large star that glows brightly",
+   "A big cloud of dust around one comet",
+   "A group of planets circling one star"
+  ],
+  "answerIndex": 0,
+  "explanation": "Our own galaxy is the Milky Way.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c067",
+  "category": "Stars & Deep-Sky",
+  "topic": "Deep-sky objects",
+  "question": "Which are the three main galaxy shapes?",
+  "choices": [
+   "Spiral, elliptical and irregular",
+   "Spiral, nebula and cluster",
+   "Round, square and flat",
+   "Comet, galaxy and cluster"
+  ],
+  "answerIndex": 0,
+  "explanation": "Nebulae, star clusters and comets are different kinds of objects. They are not galaxy types.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c068",
+  "category": "Stars & Deep-Sky",
+  "topic": "Deep-sky objects",
+  "question": "A globular cluster is:",
+  "choices": [
+   "A tightly packed ball of old stars",
+   "A glowing cloud of gas where stars form",
+   "A flat spiral of stars, gas and dust",
+   "A group of planets around one star"
+  ],
+  "answerIndex": 0,
+  "explanation": "M13 in Hercules is the best-known example in the northern sky.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c069",
+  "category": "Stars & Deep-Sky",
+  "topic": "Deep-sky objects",
+  "question": "Which deep-sky object goes with Andromeda on the official list?",
+  "choices": [
+   "The Andromeda Galaxy (M31)",
+   "The Hercules Cluster (M13)",
+   "The Orion Nebula (M42)",
+   "The Pleiades (M45)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The official list pairs each constellation with its star or deep-sky object. M31 goes with Andromeda.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c070",
+  "category": "Stars & Deep-Sky",
+  "topic": "Deep-sky objects",
+  "question": "The 2026 test asks you to find constellations on a star chart with:",
+  "choices": [
+   "No constellation lines drawn",
+   "All lines and names printed",
+   "Only the planets shown",
+   "Only the Moon shown"
+  ],
+  "answerIndex": 0,
+  "explanation": "Learn the star patterns, not just the labels.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c071",
+  "category": "Celestial Sphere",
+  "topic": "Sky positions",
+  "question": "The point directly overhead is the:",
+  "choices": [
+   "Zenith",
+   "Nadir",
+   "Horizon",
+   "Meridian"
+  ],
+  "answerIndex": 0,
+  "explanation": "Zenith is straight up from where you stand.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c072",
+  "category": "Celestial Sphere",
+  "topic": "Sky positions",
+  "question": "The point directly beneath your feet, on the opposite side of Earth, is the:",
+  "choices": [
+   "Nadir",
+   "Zenith",
+   "Horizon",
+   "Ecliptic"
+  ],
+  "answerIndex": 0,
+  "explanation": "Nadir is opposite the zenith. You can never see it.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c073",
+  "category": "Celestial Sphere",
+  "topic": "Sky positions",
+  "question": "The horizon is:",
+  "choices": [
+   "Where the sky seems to meet the ground all around you",
+   "The point in the sky straight above you",
+   "The path the Sun takes across the sky",
+   "A line running through both celestial poles"
+  ],
+  "answerIndex": 0,
+  "explanation": "Everything above it is visible, everything below it is hidden by Earth.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c074",
+  "category": "Celestial Sphere",
+  "topic": "Sky positions",
+  "question": "The celestial meridian is the imaginary line that:",
+  "choices": [
+   "Runs north to south through the zenith",
+   "Runs east to west along the horizon",
+   "Follows the Sun's yearly path",
+   "Marks the edge of the Moon's shadow"
+  ],
+  "answerIndex": 0,
+  "explanation": "It also passes through the nadir and both celestial poles. A star is highest when it crosses it.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c075",
+  "category": "Celestial Sphere",
+  "topic": "Sky positions",
+  "question": "Which direction do stars rise?",
+  "choices": [
+   "East",
+   "West",
+   "North",
+   "South"
+  ],
+  "answerIndex": 0,
+  "explanation": "Earth spins toward the east, so the sky appears to move east to west.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c076",
+  "category": "Celestial Sphere",
+  "topic": "Sky positions",
+  "question": "What makes the stars appear to move across the sky each night?",
+  "choices": [
+   "Earth's rotation",
+   "Earth's revolution",
+   "The stars orbiting Earth",
+   "The Moon's gravity"
+  ],
+  "answerIndex": 0,
+  "explanation": "Earth spins once a day, so the whole sky seems to turn.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c077",
+  "category": "Celestial Sphere",
+  "topic": "Poles & equator",
+  "question": "The north celestial pole is:",
+  "choices": [
+   "The point in the sky straight above Earth's North Pole",
+   "The bright star Sirius in the south",
+   "The point straight overhead at your location",
+   "The spot where the Sun sets each day"
+  ],
+  "answerIndex": 0,
+  "explanation": "Polaris is very close to it. Stars circle around it as Earth turns.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c078",
+  "category": "Celestial Sphere",
+  "topic": "Poles & equator",
+  "question": "The celestial equator is:",
+  "choices": [
+   "Earth's equator projected out onto the sky",
+   "The Sun's apparent yearly path through the stars",
+   "The line where the sky meets the ground",
+   "The north-south line through the zenith"
+  ],
+  "answerIndex": 0,
+  "explanation": "It sits halfway between the north and south celestial poles.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c079",
+  "category": "Celestial Sphere",
+  "topic": "Poles & equator",
+  "question": "The ecliptic is:",
+  "choices": [
+   "The Sun's apparent yearly path through the stars",
+   "Earth's equator projected out onto the sky",
+   "The north-south line through the zenith",
+   "The shadow the Moon casts during an eclipse"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Moon and planets stay close to it, and the zodiac constellations lie along it.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c080",
+  "category": "Celestial Sphere",
+  "topic": "Poles & equator",
+  "question": "The ecliptic is tilted compared with the celestial equator by about:",
+  "choices": [
+   "23.5 degrees",
+   "5 degrees",
+   "45 degrees",
+   "90 degrees"
+  ],
+  "answerIndex": 0,
+  "explanation": "This is the same as Earth's axial tilt, which is also why we have seasons.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c081",
+  "category": "Celestial Sphere",
+  "topic": "Poles & equator",
+  "question": "In Georgia (about 33 degrees north), how high above the northern horizon is Polaris?",
+  "choices": [
+   "About 33 degrees",
+   "About 90 degrees",
+   "About 10 degrees",
+   "Straight overhead"
+  ],
+  "answerIndex": 0,
+  "explanation": "Polaris's height equals your latitude. At the North Pole it is at the zenith.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c082",
+  "category": "Celestial Sphere",
+  "topic": "Poles & equator",
+  "question": "Time-lapse photos of the sky show star trails that:",
+  "choices": [
+   "Make circles around Polaris",
+   "Run straight up and down",
+   "Zigzag randomly",
+   "Point at the Sun"
+  ],
+  "answerIndex": 0,
+  "explanation": "All stars appear to circle the celestial pole as Earth turns.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c083",
+  "category": "Celestial Sphere",
+  "topic": "Poles & equator",
+  "question": "Why is the celestial sphere only a model?",
+  "choices": [
+   "Stars are at very different distances, not on a ball",
+   "All the stars are exactly the same distance",
+   "Earth is flat so a ball cannot work",
+   "The Moon sits at the center of the sphere"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is a handy way to say where objects are in the sky, but space is three-dimensional.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "c084",
+  "category": "Celestial Sphere",
+  "topic": "Poles & equator",
+  "question": "Which constellations lie along the ecliptic?",
+  "choices": [
+   "The zodiac constellations, like Taurus and Leo",
+   "Ursa Major, Ursa Minor, Draco and Cepheus",
+   "Cygnus, Hercules, Andromeda and Cassiopeia",
+   "Canis Major, Orion and Boötes only"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Sun, Moon and planets pass through these constellations.",
+  "source": "cards",
+  "url": "https://macombso.org/images/Elementary/Events/Rules/2026%20Rules/2026%20Starry%20Starry%20Night%20-%20Solar%20System.pdf"
+ },
+ {
+  "id": "r041",
+  "category": "Earth, Moon & Sun",
+  "topic": "Orbital mechanics",
+  "question": "What causes day and night on Earth?",
+  "choices": [
+   "Earth spinning on its axis",
+   "Earth going around the Sun",
+   "The Moon blocking sunlight",
+   "The Sun turning on and off"
+  ],
+  "answerIndex": 0,
+  "explanation": "Earth spins (rotates) once about every 24 hours, so each place on Earth turns toward the Sun and then away from it.",
+  "source": "research",
+  "url": "https://science.nasa.gov/earth/facts/"
+ },
+ {
+  "id": "r042",
+  "category": "Earth, Moon & Sun",
+  "topic": "Orbital mechanics",
+  "question": "What do we call Earth's trip once around the Sun, which takes about one year?",
+  "choices": [
+   "Revolution",
+   "Rotation",
+   "Eclipse",
+   "Phase"
+  ],
+  "answerIndex": 0,
+  "explanation": "Going around the Sun is a revolution. Rotation is the spinning of Earth on its own axis, which makes a day.",
+  "source": "research",
+  "url": "https://science.nasa.gov/earth/facts/"
+ },
+ {
+  "id": "r043",
+  "category": "Earth, Moon & Sun",
+  "topic": "Orbital mechanics",
+  "question": "Earth takes about 365 and a quarter days to orbit the Sun. What do we add to the calendar about every four years to make up for the extra part?",
+  "choices": [
+   "One extra day",
+   "One extra month",
+   "One extra hour",
+   "One extra week"
+  ],
+  "answerIndex": 0,
+  "explanation": "The extra quarter days add up to about one day every four years, which is why we have a leap day in a leap year.",
+  "source": "research",
+  "url": "https://spaceplace.nasa.gov/leap-year/sp"
+ },
+ {
+  "id": "r044",
+  "category": "Earth, Moon & Sun",
+  "topic": "Seasons",
+  "question": "What is the main cause of Earth's seasons?",
+  "choices": [
+   "Earth's tilted axis",
+   "Earth's distance from the Sun",
+   "The Moon's pull on Earth",
+   "Clouds blocking the Sun"
+  ],
+  "answerIndex": 0,
+  "explanation": "Earth's axis is tilted, so different parts of Earth get the Sun's most direct rays at different times of year. Distance from the Sun is not the cause.",
+  "source": "research",
+  "url": "https://spaceplace.nasa.gov/seasons/en/"
+ },
+ {
+  "id": "r045",
+  "category": "Earth, Moon & Sun",
+  "topic": "Seasons",
+  "question": "When it is summer in the Northern Hemisphere in June, what season is it in the Southern Hemisphere?",
+  "choices": [
+   "Winter",
+   "Summer",
+   "Spring",
+   "Fall"
+  ],
+  "answerIndex": 0,
+  "explanation": "The hemispheres have opposite seasons. In June the North Pole tilts toward the Sun, so the south tilts away and has winter.",
+  "source": "research",
+  "url": "https://spaceplace.nasa.gov/seasons/en/"
+ },
+ {
+  "id": "r046",
+  "category": "Earth, Moon & Sun",
+  "topic": "Seasons",
+  "question": "Earth is closest to the Sun in January. What season is it in the Northern Hemisphere then?",
+  "choices": [
+   "Winter",
+   "Summer",
+   "Spring",
+   "Fall"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is winter in the north because it is tilted away from the Sun, even though Earth is a little closer to it. Tilt, not distance, makes the seasons.",
+  "source": "research",
+  "url": "https://spaceplace.nasa.gov/seasons/en/"
+ },
+ {
+  "id": "r047",
+  "category": "Earth, Moon & Sun",
+  "topic": "Seasons",
+  "question": "What is special about the June solstice in the Northern Hemisphere?",
+  "choices": [
+   "It has the longest day of the year",
+   "It has the shortest day of the year",
+   "Day and night are equal",
+   "The Sun does not rise at all"
+  ],
+  "answerIndex": 0,
+  "explanation": "On the June solstice the Northern Hemisphere is tilted most toward the Sun, giving it the longest daytime of the year. Equal day and night happens at an equinox.",
+  "source": "research",
+  "url": "https://www.nasa.gov/blogs/watch-the-skies/2021/06/17/june-solstice-brings-summer-winter-seasons/"
+ },
+ {
+  "id": "r048",
+  "category": "Earth, Moon & Sun",
+  "topic": "Moon phases",
+  "question": "Which Moon phase comes right after the waxing crescent?",
+  "choices": [
+   "First quarter",
+   "Full Moon",
+   "Waning gibbous",
+   "New Moon"
+  ],
+  "answerIndex": 0,
+  "explanation": "The order is new, waxing crescent, first quarter, waxing gibbous, then full. Waxing means the lit part is growing.",
+  "source": "research",
+  "url": "https://science.nasa.gov/moon/moon-phases/"
+ },
+ {
+  "id": "r049",
+  "category": "Earth, Moon & Sun",
+  "topic": "Moon phases",
+  "question": "After a full Moon, the lit part of the Moon gets smaller each night. What is this called?",
+  "choices": [
+   "Waning",
+   "Waxing",
+   "Orbiting",
+   "Eclipsing"
+  ],
+  "answerIndex": 0,
+  "explanation": "Waning means shrinking, and the Moon wanes from full back to new. Waxing is when the lit part grows.",
+  "source": "research",
+  "url": "https://science.nasa.gov/moon/moon-phases/"
+ },
+ {
+  "id": "r050",
+  "category": "Earth, Moon & Sun",
+  "topic": "Moon phases",
+  "question": "About how many days does it take for the Moon to go through all its phases, from one new Moon to the next?",
+  "choices": [
+   "About 29.5 days",
+   "About 7 days",
+   "About 365 days",
+   "About 24 hours"
+  ],
+  "answerIndex": 0,
+  "explanation": "The phases repeat about every 29.5 days. Seven days is only the time from one main phase to the next, such as new to first quarter.",
+  "source": "research",
+  "url": "https://science.nasa.gov/moon/moon-phases/"
+ },
+ {
+  "id": "r051",
+  "category": "Earth, Moon & Sun",
+  "topic": "Moon phases",
+  "question": "Why do we always see the same side of the Moon from Earth?",
+  "choices": [
+   "It spins once each time it orbits Earth",
+   "It does not spin at all, it only orbits",
+   "The far side is always dark and never lit",
+   "Earth blocks the view of the other side"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Moon turns exactly once per orbit, so the same face points at us. The far side gets sunlight too, we just cannot see it.",
+  "source": "research",
+  "url": "https://science.nasa.gov/moon/facts/"
+ },
+ {
+  "id": "r052",
+  "category": "Earth, Moon & Sun",
+  "topic": "Eclipses",
+  "question": "During which Moon phase can a solar eclipse happen?",
+  "choices": [
+   "New Moon",
+   "Full Moon",
+   "First quarter",
+   "Third quarter"
+  ],
+  "answerIndex": 0,
+  "explanation": "A solar eclipse happens when the Moon passes between Earth and the Sun, which is at new Moon.",
+  "source": "research",
+  "url": "https://science.nasa.gov/resource/why-dont-we-have-a-solar-eclipse-every-month"
+ },
+ {
+  "id": "r053",
+  "category": "Earth, Moon & Sun",
+  "topic": "Eclipses",
+  "question": "What happens during a lunar eclipse?",
+  "choices": [
+   "Earth's shadow falls on the Moon",
+   "The Moon's shadow falls on Earth",
+   "The Moon moves in front of the Sun",
+   "The Sun's light switches off"
+  ],
+  "answerIndex": 0,
+  "explanation": "At full Moon, Earth can line up between the Sun and Moon, and Earth's shadow dims the Moon.",
+  "source": "research",
+  "url": "https://science.nasa.gov/eclipses/types/"
+ },
+ {
+  "id": "r054",
+  "category": "Earth, Moon & Sun",
+  "topic": "Eclipses",
+  "question": "Why don't we get a solar eclipse at every new Moon?",
+  "choices": [
+   "The Moon's orbit is tilted a little",
+   "The Moon is too small to ever line up",
+   "The Sun moves out of the way",
+   "Earth stops spinning for a while"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Moon's orbit is tilted about 5 degrees, so its shadow usually misses Earth. Eclipses only happen when the lineup is just right.",
+  "source": "research",
+  "url": "https://science.nasa.gov/resource/why-dont-we-have-a-solar-eclipse-every-month"
+ },
+ {
+  "id": "r055",
+  "category": "Earth, Moon & Sun",
+  "topic": "Eclipses",
+  "question": "What is the umbra of an eclipse shadow?",
+  "choices": [
+   "The darkest center of the shadow",
+   "The bright ring around the Sun",
+   "The lighter outer part of the shadow",
+   "The glow of the Moon"
+  ],
+  "answerIndex": 0,
+  "explanation": "The umbra is the dark center where the light is fully blocked. The lighter outer shadow is the penumbra, where you see a partial eclipse.",
+  "source": "research",
+  "url": "https://www.nasa.gov/blogs/watch-the-skies/2017/07/14/total-solar-eclipse-the-physics-of-light/"
+ },
+ {
+  "id": "r056",
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which planet is closest to the Sun?",
+  "choices": [
+   "Mercury",
+   "Venus",
+   "Mars",
+   "Earth"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mercury is the closest planet to the Sun, only about 36 million miles away on average.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mercury/facts/"
+ },
+ {
+  "id": "r057",
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which planet comes right after Earth when counting out from the Sun?",
+  "choices": [
+   "Mars",
+   "Venus",
+   "Jupiter",
+   "Mercury"
+  ],
+  "answerIndex": 0,
+  "explanation": "The order is Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. Venus is before Earth.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/planets/"
+ },
+ {
+  "id": "r058",
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which planet is the farthest from the Sun?",
+  "choices": [
+   "Neptune",
+   "Uranus",
+   "Saturn",
+   "Pluto"
+  ],
+  "answerIndex": 0,
+  "explanation": "Neptune is the eighth and most distant planet. Pluto is a dwarf planet.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/planets/"
+ },
+ {
+  "id": "r059",
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which planet is the largest in our solar system?",
+  "choices": [
+   "Jupiter",
+   "Saturn",
+   "Neptune",
+   "Earth"
+  ],
+  "answerIndex": 0,
+  "explanation": "Jupiter is the biggest planet, about 11 times as wide as Earth. Saturn is second largest.",
+  "source": "research",
+  "url": "https://science.nasa.gov/jupiter/facts/"
+ },
+ {
+  "id": "r060",
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which is the smallest planet in our solar system?",
+  "choices": [
+   "Mercury",
+   "Mars",
+   "Venus",
+   "Neptune"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mercury is the smallest planet, only a little bigger than Earth's Moon.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mercury/facts/"
+ },
+ {
+  "id": "r061",
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which planet is almost the same size as Earth?",
+  "choices": [
+   "Venus",
+   "Mars",
+   "Mercury",
+   "Uranus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Venus is about 7,521 miles across and Earth is 7,926, so Venus is Earth's size twin. Mars is much smaller.",
+  "source": "research",
+  "url": "https://science.nasa.gov/venus/facts/"
+ },
+ {
+  "id": "r062",
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which of these is a rocky, terrestrial planet?",
+  "choices": [
+   "Mars",
+   "Jupiter",
+   "Saturn",
+   "Neptune"
+  ],
+  "answerIndex": 0,
+  "explanation": "The four inner planets, Mercury, Venus, Earth and Mars, are rocky with solid surfaces. The big outer planets have no hard surface.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/planets/"
+ },
+ {
+  "id": "r063",
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Jupiter and Saturn are called gas giants. What are they mostly made of?",
+  "choices": [
+   "Hydrogen and helium",
+   "Solid rock",
+   "Frozen water only",
+   "Iron and nickel"
+  ],
+  "answerIndex": 0,
+  "explanation": "Jupiter and Saturn are mostly hydrogen and helium, like the Sun, with no hard surface to stand on.",
+  "source": "research",
+  "url": "https://science.nasa.gov/jupiter/facts/"
+ },
+ {
+  "id": "r064",
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which two planets are called ice giants?",
+  "choices": [
+   "Uranus and Neptune",
+   "Jupiter and Saturn",
+   "Mars and Venus",
+   "Mercury and Earth"
+  ],
+  "answerIndex": 0,
+  "explanation": "Uranus and Neptune are the ice giants. Most of their mass is hot, dense icy fluid over a small rocky core.",
+  "source": "research",
+  "url": "https://science.nasa.gov/uranus/facts/"
+ },
+ {
+  "id": "r065",
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which planet is the hottest, with a surface around 870 degrees Fahrenheit?",
+  "choices": [
+   "Venus",
+   "Mercury",
+   "Mars",
+   "Jupiter"
+  ],
+  "answerIndex": 0,
+  "explanation": "Venus is the hottest planet because its thick air traps heat. Mercury is closer to the Sun but has no air to hold heat in.",
+  "source": "research",
+  "url": "https://science.nasa.gov/venus/facts/"
+ },
+ {
+  "id": "r066",
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which planet has the longest day, taking about 243 Earth days to spin once?",
+  "choices": [
+   "Venus",
+   "Mercury",
+   "Neptune",
+   "Saturn"
+  ],
+  "answerIndex": 0,
+  "explanation": "Venus spins very slowly, so one day on Venus lasts about 243 Earth days.",
+  "source": "research",
+  "url": "https://science.nasa.gov/venus/facts/"
+ },
+ {
+  "id": "r067",
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "On Venus, a day is longer than what?",
+  "choices": [
+   "Its own year",
+   "Earth's year",
+   "Mercury's day",
+   "A week on Mars"
+  ],
+  "answerIndex": 0,
+  "explanation": "Venus takes about 243 Earth days to spin once but only about 225 Earth days to orbit the Sun, so its day is longer than its year.",
+  "source": "research",
+  "url": "https://science.nasa.gov/venus/facts/"
+ },
+ {
+  "id": "r068",
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which planet has the longest year, about 165 Earth years long?",
+  "choices": [
+   "Neptune",
+   "Saturn",
+   "Uranus",
+   "Jupiter"
+  ],
+  "answerIndex": 0,
+  "explanation": "Neptune is the farthest planet from the Sun, so it takes about 165 Earth years to go around once.",
+  "source": "research",
+  "url": "https://science.nasa.gov/neptune/facts/"
+ },
+ {
+  "id": "r069",
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which planet has the most known moons? (as of 2025)",
+  "choices": [
+   "Saturn",
+   "Jupiter",
+   "Uranus",
+   "Mars"
+  ],
+  "answerIndex": 0,
+  "explanation": "Saturn has more confirmed moons than any other planet: NASA counted 274 in March 2025 and 293 by August 2026. The number keeps growing as new ones are found.",
+  "source": "research",
+  "url": "https://science.nasa.gov/saturn/facts/"
+ },
+ {
+  "id": "r070",
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which planet has the biggest swing between daytime and nighttime temperatures, from about 800 F to about -290 F?",
+  "choices": [
+   "Mercury",
+   "Venus",
+   "Earth",
+   "Jupiter"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mercury has almost no air to hold in heat, so it gets very hot in daytime and very cold at night.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mercury/facts/"
+ },
+ {
+  "id": "r071",
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which of these planets has no moons at all?",
+  "choices": [
+   "Mercury",
+   "Mars",
+   "Neptune",
+   "Uranus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mercury has no moons, and neither does Venus. Mars has two, and Uranus and Neptune have many.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mercury/facts/"
+ },
+ {
+  "id": "r072",
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which planet has the shortest day, spinning around in about 10 hours?",
+  "choices": [
+   "Jupiter",
+   "Earth",
+   "Mercury",
+   "Neptune"
+  ],
+  "answerIndex": 0,
+  "explanation": "Jupiter is the biggest planet but spins the fastest, with a day of about 9.9 hours.",
+  "source": "research",
+  "url": "https://science.nasa.gov/jupiter/facts/"
+ },
+ {
+  "id": "r073",
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "About how long is one year on Mars?",
+  "choices": [
+   "About 687 Earth days",
+   "About 88 Earth days",
+   "About 365 Earth days",
+   "About 12 Earth years"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mars is farther from the Sun than Earth, so it takes about 687 Earth days to orbit once.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mars/facts/"
+ },
+ {
+  "id": "r074",
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "A photo shows a giant storm, wider than Earth, called the Great Red Spot. Which planet is it?",
+  "choices": [
+   "Jupiter",
+   "Mars",
+   "Saturn",
+   "Neptune"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Great Red Spot is a huge storm on Jupiter that has been seen for over 300 years. Mars is red but has no giant spot.",
+  "source": "research",
+  "url": "https://science.nasa.gov/jupiter/facts/"
+ },
+ {
+  "id": "r075",
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Which planet has a giant canyon called Valles Marineris?",
+  "choices": [
+   "Mars",
+   "Venus",
+   "Mercury",
+   "Earth"
+  ],
+  "answerIndex": 0,
+  "explanation": "Valles Marineris on Mars is the biggest canyon in the solar system, about 2,400 miles long.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mars/facts/"
+ },
+ {
+  "id": "r076",
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Olympus Mons, the tallest known volcano in the solar system, is on which planet?",
+  "choices": [
+   "Mars",
+   "Earth",
+   "Venus",
+   "Jupiter"
+  ],
+  "answerIndex": 0,
+  "explanation": "Olympus Mons on Mars is more than 25 miles tall, much taller than Mount Everest.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mars/facts/"
+ },
+ {
+  "id": "r077",
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "What are Saturn's bright rings mostly made of?",
+  "choices": [
+   "Chunks of ice and rock",
+   "Solid gold",
+   "Clouds of gas",
+   "Liquid water"
+  ],
+  "answerIndex": 0,
+  "explanation": "Saturn's rings are billions of small pieces of ice and rock, some tiny and some big, all orbiting the planet.",
+  "source": "research",
+  "url": "https://science.nasa.gov/saturn/facts/"
+ },
+ {
+  "id": "r078",
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Which planet is so light for its size that it could float in a giant bathtub?",
+  "choices": [
+   "Saturn",
+   "Earth",
+   "Mars",
+   "Mercury"
+  ],
+  "answerIndex": 0,
+  "explanation": "Saturn is the only planet less dense than water, because it is mostly light hydrogen and helium.",
+  "source": "research",
+  "url": "https://science.nasa.gov/saturn/facts/"
+ },
+ {
+  "id": "r079",
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Which planet looks like it spins on its side because it is tipped over almost 98 degrees?",
+  "choices": [
+   "Uranus",
+   "Mars",
+   "Jupiter",
+   "Mercury"
+  ],
+  "answerIndex": 0,
+  "explanation": "Uranus is tilted so far it rolls around the Sun like a ball on its side. Earth is tilted only a little.",
+  "source": "research",
+  "url": "https://science.nasa.gov/uranus/facts/"
+ },
+ {
+  "id": "r080",
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Which planet is a deep blue color because of methane gas in its air?",
+  "choices": [
+   "Neptune",
+   "Mars",
+   "Mercury",
+   "Jupiter"
+  ],
+  "answerIndex": 0,
+  "explanation": "Methane absorbs red light and reflects blue light. Uranus has methane too but looks paler blue-green.",
+  "source": "research",
+  "url": "https://science.nasa.gov/neptune/facts/"
+ },
+ {
+  "id": "r081",
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Which planet is covered in thick clouds that hide its surface?",
+  "choices": [
+   "Venus",
+   "Mars",
+   "Mercury",
+   "Earth"
+  ],
+  "answerIndex": 0,
+  "explanation": "Venus is wrapped in thick clouds of sulfuric acid that we cannot see through. Mercury has no clouds because it has almost no air.",
+  "source": "research",
+  "url": "https://science.nasa.gov/venus/facts/"
+ },
+ {
+  "id": "r082",
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Which planet looks gray and covered with craters, much like our Moon?",
+  "choices": [
+   "Mercury",
+   "Neptune",
+   "Venus",
+   "Jupiter"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mercury has been hit by many space rocks over billions of years, leaving a crater-covered surface like the Moon.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mercury/facts/"
+ },
+ {
+  "id": "r083",
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Why does Mars look red?",
+  "choices": [
+   "Rusty iron in its dirt and dust",
+   "It is covered in red lava",
+   "It is very close to the Sun",
+   "Red oceans cover it"
+  ],
+  "answerIndex": 0,
+  "explanation": "Iron in Martian rock and dust has rusted, which gives the planet its red look from far away.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mars/facts/"
+ },
+ {
+  "id": "r084",
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which planet has the fastest winds in the solar system, over 1,200 miles per hour?",
+  "choices": [
+   "Neptune",
+   "Earth",
+   "Mars",
+   "Venus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Neptune has the strongest winds of any planet, much faster than the winds on Jupiter or Earth.",
+  "source": "research",
+  "url": "https://science.nasa.gov/neptune/facts/"
+ },
+ {
+  "id": "r085",
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which is the only planet known to have liquid water on its surface?",
+  "choices": [
+   "Earth",
+   "Mars",
+   "Venus",
+   "Mercury"
+  ],
+  "answerIndex": 0,
+  "explanation": "Earth's oceans cover about 71 percent of its surface. Mars has ice and dry riverbeds, but no pools of liquid water on top.",
+  "source": "research",
+  "url": "https://science.nasa.gov/earth/facts/"
+ },
+ {
+  "id": "r086",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Meteors & meteorites",
+  "question": "What do scientists call a small space rock that is still traveling through space?",
+  "choices": [
+   "Meteoroid",
+   "Meteor",
+   "Meteorite",
+   "Planetoid"
+  ],
+  "answerIndex": 0,
+  "explanation": "A space rock is a meteoroid while it is still out in space. It gets a new name if it enters our air or lands.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+ },
+ {
+  "id": "r087",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Meteors & meteorites",
+  "question": "What is a meteor?",
+  "choices": [
+   "The streak of light made when a space rock burns up in the air",
+   "A space rock sitting on the ground after it lands",
+   "A frozen ball of ice that circles the Sun",
+   "A rocky world between Mars and Jupiter"
+  ],
+  "answerIndex": 0,
+  "explanation": "A meteor is the flash of light we call a shooting star. The rock that reaches the ground is a meteorite, not a meteor.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+ },
+ {
+  "id": "r088",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Meteors & meteorites",
+  "question": "A rock from space that survives the trip through the atmosphere and lands on Earth is called a what?",
+  "choices": [
+   "Meteorite",
+   "Meteoroid",
+   "Meteor",
+   "Comet"
+  ],
+  "answerIndex": 0,
+  "explanation": "Meteorites are the space rocks that make it to the ground. Meteors burn up in the sky as streaks of light.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+ },
+ {
+  "id": "r089",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Asteroids",
+  "question": "Where is the main asteroid belt found?",
+  "choices": [
+   "Between the orbits of Mars and Jupiter",
+   "Between the orbits of Earth and Mars",
+   "Between the orbits of Saturn and Uranus",
+   "Beyond the orbit of Neptune"
+  ],
+  "answerIndex": 0,
+  "explanation": "Most asteroids orbit the Sun in a belt between Mars and Jupiter. The icy region past Neptune is the Kuiper Belt.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/asteroids/facts/"
+ },
+ {
+  "id": "r090",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Asteroids",
+  "question": "Asteroids are mostly leftover pieces from what?",
+  "choices": [
+   "The formation of the solar system about 4.6 billion years ago",
+   "A giant planet that exploded long after the dinosaurs",
+   "Moons that were thrown out of Saturn's rings",
+   "Pieces of the Sun that cooled down in space"
+  ],
+  "answerIndex": 0,
+  "explanation": "Asteroids are rocky leftovers from when the planets formed. Jupiter's gravity kept a planet from forming in the belt.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/asteroids/facts/"
+ },
+ {
+  "id": "r091",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Asteroids",
+  "question": "What are metal-rich M-type asteroids made mostly of?",
+  "choices": [
+   "Nickel and iron",
+   "Frozen water and dust",
+   "Liquid methane",
+   "Soft gray clay only"
+  ],
+  "answerIndex": 0,
+  "explanation": "M-type asteroids are metallic, made of nickel-iron. Most common asteroids are darker and made of clay and rock.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/asteroids/facts/"
+ },
+ {
+  "id": "r092",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Comets",
+  "question": "Which way does a comet's tail point?",
+  "choices": [
+   "Away from the Sun",
+   "Toward the Sun",
+   "In the direction the comet is moving",
+   "Toward the nearest planet"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sunlight and the solar wind push gas and dust away from the Sun. So a tail points away from the Sun, even when the comet is heading outward.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/comets/facts/"
+ },
+ {
+  "id": "r093",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Comets",
+  "question": "What is the nucleus of a comet?",
+  "choices": [
+   "Its solid, frozen core of ice, gas, and dust",
+   "Its long glowing tail",
+   "The fuzzy cloud of gas around it",
+   "The bright streak seen from Earth"
+  ],
+  "answerIndex": 0,
+  "explanation": "The nucleus is the solid icy center, often just a few miles across. The coma and tail form when it warms up.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/comets/facts/"
+ },
+ {
+  "id": "r094",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Comets",
+  "question": "What is a comet's coma?",
+  "choices": [
+   "A cloud of gas that forms around the nucleus as it warms",
+   "A ring of small rocks around the comet's tail",
+   "The solid icy and dusty center of the comet",
+   "A big crater on the comet's surface"
+  ],
+  "answerIndex": 0,
+  "explanation": "When a comet nears the Sun, its ices turn to gas and make a fuzzy cloud called the coma. The solid core inside is the nucleus.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/comets/facts/"
+ },
+ {
+  "id": "r095",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Comets",
+  "question": "About how often does Halley's Comet return to the inner solar system?",
+  "choices": [
+   "Every 76 years or so",
+   "Every 7 years or so",
+   "Every 760 years or so",
+   "Every year in August"
+  ],
+  "answerIndex": 0,
+  "explanation": "Halley's Comet comes back about every 76 years. It was last seen in 1986 and should return in 2061.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/comets/1p-halley"
+ },
+ {
+  "id": "r096",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Meteors & meteorites",
+  "question": "In which month do the Perseid meteors usually peak?",
+  "choices": [
+   "August",
+   "February",
+   "May",
+   "October"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Perseids peak around August 12 each year. They happen when Earth passes through dust left by Comet Swift-Tuttle.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+ },
+ {
+  "id": "r097",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Meteors & meteorites",
+  "question": "What causes most meteor showers, like the Perseids?",
+  "choices": [
+   "Earth passing through a trail of bits left behind by a comet",
+   "The Moon crashing into small asteroids in orbit",
+   "Stars burning out and falling to the ground",
+   "Jupiter's storms throwing rocks out into space"
+  ],
+  "answerIndex": 0,
+  "explanation": "Comets leave dusty trails. When Earth crosses one, the bits burn up as many meteors. The Geminids are an exception, coming from an asteroid named Phaethon.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+ },
+ {
+  "id": "r098",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "What makes an object a dwarf planet instead of a full planet?",
+  "choices": [
+   "It has not cleared other debris out of its orbit",
+   "It is not round like the planets are",
+   "It does not orbit around the Sun at all",
+   "It has no moons circling around it"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dwarf planets orbit the Sun and are nearly round, but they have not cleared their orbit of other objects.",
+  "source": "research",
+  "url": "https://science.nasa.gov/dwarf-planets/"
+ },
+ {
+  "id": "r099",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "Which dwarf planet is found in the asteroid belt between Mars and Jupiter?",
+  "choices": [
+   "Ceres",
+   "Pluto",
+   "Eris",
+   "Makemake"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ceres is the only dwarf planet in the inner solar system. The other four are far out beyond Neptune.",
+  "source": "research",
+  "url": "https://science.nasa.gov/dwarf-planets/"
+ },
+ {
+  "id": "r100",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "Which of these is a dwarf planet found beyond Neptune?",
+  "choices": [
+   "Makemake",
+   "Ceres",
+   "Vesta",
+   "Phobos"
+  ],
+  "answerIndex": 0,
+  "explanation": "Makemake orbits in the Kuiper Belt past Neptune. Ceres is closer in, and Vesta is an asteroid.",
+  "source": "research",
+  "url": "https://science.nasa.gov/dwarf-planets/makemake/"
+ },
+ {
+  "id": "r101",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "What is Charon?",
+  "choices": [
+   "Pluto's largest moon, about half Pluto's size",
+   "A dwarf planet orbiting near the star Eris",
+   "A comet that passes by Pluto every year",
+   "A thin ring of ice circling around Pluto"
+  ],
+  "answerIndex": 0,
+  "explanation": "Charon is so big compared with Pluto that they lock faces toward each other. It is the largest of Pluto's five moons.",
+  "source": "research",
+  "url": "https://science.nasa.gov/dwarf-planets/pluto/moons/charon/"
+ },
+ {
+  "id": "r102",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "Which dwarf planet has slightly more mass than Pluto even though it is about the same size?",
+  "choices": [
+   "Eris",
+   "Haumea",
+   "Ceres",
+   "Makemake"
+  ],
+  "answerIndex": 0,
+  "explanation": "Eris is about Pluto's size but a little heavier. Finding it helped lead to Pluto's 2006 reclassification.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/"
+ },
+ {
+  "id": "r103",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "Which dwarf planet is shaped like a football because it spins very fast?",
+  "choices": [
+   "Haumea",
+   "Ceres",
+   "Pluto",
+   "Eris"
+  ],
+  "answerIndex": 0,
+  "explanation": "Haumea turns about once every 4 hours, and the spin stretches it into an oval.",
+  "source": "research",
+  "url": "https://science.nasa.gov/dwarf-planets/haumea/"
+ },
+ {
+  "id": "r104",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "Which NASA spacecraft was the first to visit a dwarf planet when it reached Ceres in 2015?",
+  "choices": [
+   "Dawn",
+   "New Horizons",
+   "Voyager 2",
+   "Cassini"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dawn orbited Ceres and was the first spacecraft to orbit a dwarf planet. New Horizons flew past Pluto.",
+  "source": "research",
+  "url": "https://science.nasa.gov/dwarf-planets/ceres/"
+ },
+ {
+  "id": "r105",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "Which object was called a planet until 2006, when it became a dwarf planet?",
+  "choices": [
+   "Pluto",
+   "Ceres",
+   "Neptune",
+   "Triton"
+  ],
+  "answerIndex": 0,
+  "explanation": "In 2006 the IAU set new rules, and Pluto did not meet the part about clearing its orbit.",
+  "source": "research",
+  "url": "https://science.nasa.gov/dwarf-planets/"
+ },
+ {
+  "id": "r106",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Kuiper Belt & Oort Cloud",
+  "question": "Where is the Kuiper Belt?",
+  "choices": [
+   "Beyond Neptune's orbit",
+   "Between Mars and Jupiter",
+   "Between Earth and Venus",
+   "Around Jupiter"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Kuiper Belt is a doughnut-shaped zone of icy bodies starting around 30 times Earth's distance from the Sun, past Neptune.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/"
+ },
+ {
+  "id": "r107",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Kuiper Belt & Oort Cloud",
+  "question": "What is the shape of the Oort Cloud?",
+  "choices": [
+   "A huge spherical shell around the solar system",
+   "A flat disk shaped like a big pancake",
+   "A thin ring of ice circling around Saturn",
+   "A long glowing tail stretching behind the Sun"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Oort Cloud is like a giant icy bubble surrounding everything. The Kuiper Belt is the flat, doughnut-like one.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/"
+ },
+ {
+  "id": "r108",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Kuiper Belt & Oort Cloud",
+  "question": "Short-period comets, which circle the Sun in under 200 years, mostly come from which region?",
+  "choices": [
+   "The Kuiper Belt",
+   "The asteroid belt",
+   "The Oort Cloud",
+   "The Sun's corona"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Kuiper Belt supplies short-period comets. The faraway Oort Cloud sends long-period comets that can take far longer.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/comets/facts/"
+ },
+ {
+  "id": "r109",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Kuiper Belt & Oort Cloud",
+  "question": "What is the heliosphere?",
+  "choices": [
+   "A giant bubble around the Sun made by the solar wind",
+   "The Sun's bright outer atmosphere, the corona",
+   "A ring of icy comets past Neptune",
+   "The layer of gas that surrounds our Earth"
+  ],
+  "answerIndex": 0,
+  "explanation": "The solar wind blows out a bubble that goes far past the planets. Its edge is called the heliopause.",
+  "source": "research",
+  "url": "https://www.nasa.gov/mission_pages/sunearth/science/heliosphere.html"
+ },
+ {
+  "id": "r110",
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Kuiper Belt & Oort Cloud",
+  "question": "Which Kuiper Belt object did New Horizons fly past on January 1, 2019, after visiting Pluto?",
+  "choices": [
+   "Arrokoth",
+   "Haumea",
+   "Charon",
+   "Phaethon"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arrokoth looks like two snowball-like lobes stuck together. It is the most distant object explored by a spacecraft so far.",
+  "source": "research",
+  "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/"
+ },
+ {
+  "id": "r111",
+  "category": "Moons",
+  "topic": "Mars & Neptune moons",
+  "question": "Which of Mars's moons circles the planet three times a day?",
+  "choices": [
+   "Phobos",
+   "Deimos",
+   "Titan",
+   "Triton"
+  ],
+  "answerIndex": 0,
+  "explanation": "Phobos is so close to Mars that it zips around very fast. Deimos is farther out and takes about 30 hours.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mars/moons/phobos/"
+ },
+ {
+  "id": "r112",
+  "category": "Moons",
+  "topic": "Mars & Neptune moons",
+  "question": "Which Mars moon is smaller and looks a bit smoother, with some craters partly filled in?",
+  "choices": [
+   "Deimos",
+   "Phobos",
+   "Europa",
+   "Mimas"
+  ],
+  "answerIndex": 0,
+  "explanation": "Deimos is only about 15 km long, and it looks smoother than Phobos.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mars/moons/deimos/"
+ },
+ {
+  "id": "r113",
+  "category": "Moons",
+  "topic": "Mars & Neptune moons",
+  "question": "How would you describe the shape of Mars's two moons?",
+  "choices": [
+   "Small and lumpy, like potatoes",
+   "Perfectly round like marbles",
+   "Long and thin like needles",
+   "Flat like pancakes"
+  ],
+  "answerIndex": 0,
+  "explanation": "Phobos and Deimos are too small for gravity to pull them into balls, so they are irregular and lumpy.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mars/moons/deimos/"
+ },
+ {
+  "id": "r114",
+  "category": "Moons",
+  "topic": "Mars & Neptune moons",
+  "question": "What may eventually happen to Phobos as it slowly moves closer to Mars?",
+  "choices": [
+   "It may crash into Mars or break up into a ring",
+   "It will fly away from Mars and escape",
+   "It will grow bigger and become a planet",
+   "It will stop moving and stay in place"
+  ],
+  "answerIndex": 0,
+  "explanation": "Phobos gets about 6 feet closer each century. In about 50 million years it may hit Mars or become a ring.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mars/moons/phobos/"
+ },
+ {
+  "id": "r115",
+  "category": "Moons",
+  "topic": "Mars & Neptune moons",
+  "question": "What is unusual about the orbit of Neptune's moon Triton?",
+  "choices": [
+   "It orbits backward, opposite to Neptune's spin",
+   "It orbits Neptune once a day",
+   "It crosses Neptune's rings",
+   "It orbits far above the planet's poles only"
+  ],
+  "answerIndex": 0,
+  "explanation": "Triton's backward orbit is called retrograde. Almost all other large moons orbit the same way their planet spins.",
+  "source": "research",
+  "url": "https://science.nasa.gov/neptune/moons/triton/"
+ },
+ {
+  "id": "r116",
+  "category": "Moons",
+  "topic": "Mars & Neptune moons",
+  "question": "Where did scientists think Triton came from?",
+  "choices": [
+   "It was a Kuiper Belt object captured by Neptune",
+   "It was born out of Neptune's rings",
+   "It broke off from Earth",
+   "It came from the asteroid belt"
+  ],
+  "answerIndex": 0,
+  "explanation": "Triton's backward orbit hints that Neptune's gravity captured it from the Kuiper Belt long ago.",
+  "source": "research",
+  "url": "https://science.nasa.gov/neptune/moons/triton/"
+ },
+ {
+  "id": "r117",
+  "category": "Moons",
+  "topic": "Mars & Neptune moons",
+  "question": "What did Voyager 2 spot on Triton in 1989?",
+  "choices": [
+   "Active geysers",
+   "Giant oceans of water",
+   "Thick green forests",
+   "Dozens of rings"
+  ],
+  "answerIndex": 0,
+  "explanation": "Voyager 2 found geysers erupting on Triton, even though its surface is extremely cold, about -235 degrees C.",
+  "source": "research",
+  "url": "https://science.nasa.gov/neptune/moons/triton/"
+ },
+ {
+  "id": "r118",
+  "category": "Moons",
+  "topic": "Jupiter's moons",
+  "question": "Which of Jupiter's moons is the most volcanic place in the solar system?",
+  "choices": [
+   "Io",
+   "Europa",
+   "Ganymede",
+   "Callisto"
+  ],
+  "answerIndex": 0,
+  "explanation": "Io has hundreds of volcanoes. Europa is icy, and Callisto is covered in craters.",
+  "source": "research",
+  "url": "https://science.nasa.gov/jupiter/moons/io/"
+ },
+ {
+  "id": "r119",
+  "category": "Moons",
+  "topic": "Jupiter's moons",
+  "question": "Which Jupiter moon has a salty ocean hiding under an icy shell?",
+  "choices": [
+   "Europa",
+   "Io",
+   "Callisto",
+   "Hyperion"
+  ],
+  "answerIndex": 0,
+  "explanation": "Europa has strong evidence for a saltwater ocean below its ice. Io has volcanoes instead.",
+  "source": "research",
+  "url": "https://science.nasa.gov/jupiter/moons/europa/"
+ },
+ {
+  "id": "r120",
+  "category": "Moons",
+  "topic": "Jupiter's moons",
+  "question": "Which moon is the largest in the whole solar system?",
+  "choices": [
+   "Ganymede",
+   "Titan",
+   "Callisto",
+   "The Moon"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ganymede is bigger than the planet Mercury. Titan is Saturn's largest moon but is second to Ganymede.",
+  "source": "research",
+  "url": "https://science.nasa.gov/jupiter/moons/ganymede/"
+ },
+ {
+  "id": "r121",
+  "category": "Moons",
+  "topic": "Jupiter's moons",
+  "question": "What special feature does Ganymede have that no other known moon has?",
+  "choices": [
+   "Its own magnetic field",
+   "A ring system",
+   "A thick orange atmosphere",
+   "A backward orbit"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ganymede is the only known moon with its own magnetic field, which makes auroras near its poles.",
+  "source": "research",
+  "url": "https://science.nasa.gov/jupiter/moons/ganymede/"
+ },
+ {
+  "id": "r122",
+  "category": "Moons",
+  "topic": "Jupiter's moons",
+  "question": "Which Jupiter moon is covered with so many craters that it is the most heavily cratered object in the solar system?",
+  "choices": [
+   "Callisto",
+   "Io",
+   "Europa",
+   "Ganymede"
+  ],
+  "answerIndex": 0,
+  "explanation": "Callisto's surface is peppered with old impact craters. Io's volcanoes keep its surface looking new.",
+  "source": "research",
+  "url": "https://science.nasa.gov/jupiter/moons/callisto/"
+ },
+ {
+  "id": "r123",
+  "category": "Moons",
+  "topic": "Jupiter's moons",
+  "question": "Which NASA spacecraft launched in October 2024 to study whether Europa could support life?",
+  "choices": [
+   "Europa Clipper",
+   "Dawn",
+   "Cassini",
+   "New Horizons"
+  ],
+  "answerIndex": 0,
+  "explanation": "Europa Clipper is heading to Jupiter to study the ocean world Europa. Cassini studied Saturn.",
+  "source": "research",
+  "url": "https://science.nasa.gov/jupiter/moons/europa/"
+ },
+ {
+  "id": "r124",
+  "category": "Moons",
+  "topic": "Saturn's moons",
+  "question": "Which Saturn moon looks like the Death Star because of its giant crater named Herschel?",
+  "choices": [
+   "Mimas",
+   "Hyperion",
+   "Iapetus",
+   "Enceladus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Herschel is about 80 miles wide, a third of Mimas's face. It makes the moon look like the Death Star.",
+  "source": "research",
+  "url": "https://science.nasa.gov/saturn/moons/mimas/"
+ },
+ {
+  "id": "r125",
+  "category": "Moons",
+  "topic": "Saturn's moons",
+  "question": "Which Saturn moon shoots geysers of water vapor and ice into space?",
+  "choices": [
+   "Enceladus",
+   "Mimas",
+   "Titan",
+   "Hyperion"
+  ],
+  "answerIndex": 0,
+  "explanation": "Enceladus has jets of water and ice from a salty ocean under its icy shell. Cassini flew through them.",
+  "source": "research",
+  "url": "https://science.nasa.gov/saturn/moons/enceladus/"
+ },
+ {
+  "id": "r126",
+  "category": "Moons",
+  "topic": "Saturn's moons",
+  "question": "Which Saturn moon looks like a sponge and tumbles unpredictably as it orbits?",
+  "choices": [
+   "Hyperion",
+   "Titan",
+   "Mimas",
+   "Enceladus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hyperion is potato-shaped with a punched-in surface like a sponge. Its odd shape makes it tumble.",
+  "source": "research",
+  "url": "https://science.nasa.gov/saturn/moons/hyperion/"
+ },
+ {
+  "id": "r127",
+  "category": "Moons",
+  "topic": "Saturn's moons",
+  "question": "Which Saturn moon is two-toned, with one very dark side and one bright side?",
+  "choices": [
+   "Iapetus",
+   "Enceladus",
+   "Titan",
+   "Mimas"
+  ],
+  "answerIndex": 0,
+  "explanation": "Iapetus has a coal-dark front side and a much brighter back side. It also has a tall ridge along its equator.",
+  "source": "research",
+  "url": "https://science.nasa.gov/saturn/moons/iapetus/"
+ },
+ {
+  "id": "r128",
+  "category": "Moons",
+  "topic": "Saturn's moons",
+  "question": "Which is the only moon with a thick atmosphere?",
+  "choices": [
+   "Titan",
+   "Ganymede",
+   "Triton",
+   "Io"
+  ],
+  "answerIndex": 0,
+  "explanation": "Titan, Saturn's biggest moon, has a thick hazy atmosphere. Other moons have little or no air.",
+  "source": "research",
+  "url": "https://science.nasa.gov/saturn/moons/titan/"
+ },
+ {
+  "id": "r129",
+  "category": "Moons",
+  "topic": "Saturn's moons",
+  "question": "What fills the lakes and seas on Saturn's moon Titan?",
+  "choices": [
+   "Liquid methane and ethane",
+   "Water like on Earth",
+   "Melted rock",
+   "Liquid sulfur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Titan is so cold that methane and ethane stay liquid on the surface and act like water does on Earth.",
+  "source": "research",
+  "url": "https://science.nasa.gov/saturn/moons/titan/"
+ },
+ {
+  "id": "r130",
+  "category": "Moons",
+  "topic": "Saturn's moons",
+  "question": "What strange feature runs along the middle of Iapetus, like a mountain wall?",
+  "choices": [
+   "A tall ridge around its equator",
+   "A giant canyon over its poles",
+   "A set of volcanoes",
+   "A ring of water"
+  ],
+  "answerIndex": 0,
+  "explanation": "A band of mountains about 6 miles high circles Iapetus's equator. Scientists are still debating how it formed.",
+  "source": "research",
+  "url": "https://science.nasa.gov/saturn/moons/iapetus/"
+ },
+ {
+  "id": "r001",
+  "category": "Space Missions",
+  "topic": "Moon missions",
+  "question": "Which mission carried the first humans to walk on the Moon in 1969?",
+  "choices": [
+   "Apollo 11",
+   "Apollo 13",
+   "Artemis I",
+   "Voyager 1"
+  ],
+  "answerIndex": 0,
+  "explanation": "Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon on July 20, 1969. Artemis I flew around the Moon in 2022 with no crew.",
+  "source": "research",
+  "url": "https://www.nasa.gov/mission/apollo-11/"
+ },
+ {
+  "id": "r002",
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "Which pair of spacecraft launched in 1977 carries gold-plated records of Earth's sounds and music?",
+  "choices": [
+   "Voyager 1 and 2",
+   "Pioneer 10 and 11",
+   "Viking 1 and 2",
+   "Mariner 9 and 10"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Voyager spacecraft each carry a Golden Record meant to show life on Earth to anyone who finds it. The Pioneer probes carried metal plaques instead.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/"
+ },
+ {
+  "id": "r003",
+  "category": "Space Missions",
+  "topic": "Mars rovers & landers",
+  "question": "Which small rover became the first to drive on Mars after landing with Mars Pathfinder in 1997?",
+  "choices": [
+   "Sojourner",
+   "Spirit",
+   "Curiosity",
+   "Perseverance"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sojourner was about the size of a microwave oven and was the first wheeled vehicle to operate on Mars. Spirit, Curiosity, and Perseverance came later.",
+  "source": "research",
+  "url": "https://www.nasa.gov/image-feature/nasas-first-rover-on-the-red-planet/"
+ },
+ {
+  "id": "r004",
+  "category": "Space Missions",
+  "topic": "Mars rovers & landers",
+  "question": "Which small helicopter made the first powered, controlled flight on another planet?",
+  "choices": [
+   "Ingenuity",
+   "Sojourner",
+   "Dragonfly",
+   "Opportunity"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ingenuity flew on Mars on April 19, 2021, after riding there on the Perseverance rover. Sojourner and Opportunity were rovers that drove, not flew.",
+  "source": "research",
+  "url": "https://www.jpl.nasa.gov/news/nasas-ingenuity-mars-helicopter-succeeds-in-historic-first-flight/"
+ },
+ {
+  "id": "r005",
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "Which NASA and ESA mission to Saturn carried the Huygens probe that landed on the moon Titan in 2005?",
+  "choices": [
+   "Cassini-Huygens",
+   "Galileo",
+   "Juno",
+   "Voyager 2"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cassini carried the ESA-built Huygens probe to Saturn, and Huygens parachuted down to Titan on January 14, 2005. Galileo and Juno went to Jupiter, not Saturn.",
+  "source": "research",
+  "url": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/The_Huygens_landing_br_one_year_on"
+ },
+ {
+  "id": "r006",
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "Which NASA spacecraft crashed into an asteroid moon on purpose to test a way to protect Earth?",
+  "choices": [
+   "DART",
+   "Lucy",
+   "Dawn",
+   "Psyche"
+  ],
+  "answerIndex": 0,
+  "explanation": "DART hit the small asteroid moon Dimorphos in 2022 to see if a spacecraft could nudge an asteroid's path. Lucy, Dawn, and Psyche study asteroids but do not hit them.",
+  "source": "research",
+  "url": "https://www.nasa.gov/missions/dart/nasas-dart-mission-changed-orbit-of-asteroid-didymos-around-sun"
+ },
+ {
+  "id": "r007",
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "Which mission scooped up rocks and dust from the asteroid Bennu and brought them to Earth in 2023?",
+  "choices": [
+   "OSIRIS-REx",
+   "Hayabusa2",
+   "Rosetta",
+   "New Horizons"
+  ],
+  "answerIndex": 0,
+  "explanation": "OSIRIS-REx collected the sample in 2020 and dropped it to Earth in Utah on September 24, 2023. Hayabusa2 (Japan) brought samples from a different asteroid, Ryugu.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mission/osiris-rex/"
+ },
+ {
+  "id": "r008",
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "Which mission was the first spacecraft to orbit two different bodies, the asteroid Vesta and the dwarf planet Ceres?",
+  "choices": [
+   "Dawn",
+   "Rosetta",
+   "Galileo",
+   "Magellan"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dawn used ion engines to orbit Vesta (2011) and then Ceres (2015). Rosetta orbited a comet instead.",
+  "source": "research",
+  "url": "https://www.jpl.nasa.gov/missions/dawn/"
+ },
+ {
+  "id": "r009",
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "Which ESA mission carried a lander called Philae that made the first landing on a comet?",
+  "choices": [
+   "Rosetta",
+   "Dawn",
+   "Hayabusa2",
+   "Lucy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Rosetta's lander Philae touched down on Comet 67P on November 12, 2014. Hayabusa2 visited an asteroid, not a comet.",
+  "source": "research",
+  "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Touchdown!_Rosetta_s_Philae_probe_lands_on_comet"
+ },
+ {
+  "id": "r010",
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "Which mission flew past the dwarf planet Pluto in July 2015?",
+  "choices": [
+   "New Horizons",
+   "Voyager 2",
+   "Cassini",
+   "Juno"
+  ],
+  "answerIndex": 0,
+  "explanation": "New Horizons made its closest approach to Pluto on July 14, 2015. Voyager 2 visited Uranus and Neptune but never went near Pluto.",
+  "source": "research",
+  "url": "https://science.nasa.gov/blogs/new-horizons/2016/04/22/pluto-flyby-the-story-of-a-lifetime/"
+ },
+ {
+  "id": "r011",
+  "category": "Space Missions",
+  "topic": "Sun & inner planets",
+  "question": "Which spacecraft became the first to go into orbit around Mercury in 2011?",
+  "choices": [
+   "MESSENGER",
+   "Mariner 10",
+   "Magellan",
+   "Parker Solar Probe"
+  ],
+  "answerIndex": 0,
+  "explanation": "MESSENGER began orbiting Mercury on March 17, 2011. Mariner 10 only flew past Mercury in the 1970s and never orbited it.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mission/messenger/"
+ },
+ {
+  "id": "r012",
+  "category": "Space Missions",
+  "topic": "Sun & inner planets",
+  "question": "Which spacecraft used radar to see through Venus's thick clouds and map its surface?",
+  "choices": [
+   "Magellan",
+   "MESSENGER",
+   "Mariner 10",
+   "Pioneer 11"
+  ],
+  "answerIndex": 0,
+  "explanation": "Magellan's radar mapped about 98 percent of Venus in the early 1990s. Cameras cannot see Venus's surface through the clouds, so radar was needed.",
+  "source": "research",
+  "url": "https://nssdc.gsfc.nasa.gov/planetary/magellan.html"
+ },
+ {
+  "id": "r013",
+  "category": "Space Missions",
+  "topic": "Sun & inner planets",
+  "question": "Which spacecraft has flown through the Sun's outer atmosphere, the corona, closer than any spacecraft before it?",
+  "choices": [
+   "Parker Solar Probe",
+   "SOHO solar observatory",
+   "Hubble Space Telescope",
+   "Dawn asteroid orbiter"
+  ],
+  "answerIndex": 0,
+  "explanation": "Parker Solar Probe passed about 3.8 million miles above the Sun's surface in December 2024. SOHO watches the Sun from far away.",
+  "source": "research",
+  "url": "https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/"
+ },
+ {
+  "id": "r014",
+  "category": "Space Missions",
+  "topic": "Telescopes",
+  "question": "Which space telescope has a main mirror made of 18 gold-coated hexagon-shaped pieces?",
+  "choices": [
+   "James Webb Space Telescope",
+   "Hubble Space Telescope",
+   "Kepler",
+   "TESS"
+  ],
+  "answerIndex": 0,
+  "explanation": "Webb's mirror segments are beryllium coated with gold to collect faint infrared light. Hubble has a single round mirror.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mission/webb/fact-sheet/"
+ },
+ {
+  "id": "r015",
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "Which Japanese mission brought samples from the asteroid Ryugu back to Earth in December 2020?",
+  "choices": [
+   "Hayabusa2",
+   "OSIRIS-REx",
+   "Chandrayaan-3",
+   "Dawn"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hayabusa2's sample capsule landed in Australia on December 6, 2020. OSIRIS-REx is a NASA mission that visited the asteroid Bennu.",
+  "source": "research",
+  "url": "https://global.jaxa.jp/projects/sas/hayabusa2/index.html"
+ },
+ {
+  "id": "r016",
+  "category": "Space Missions",
+  "topic": "Mars rovers & landers",
+  "question": "What did the Viking landers find when their experiments looked for life in Martian soil?",
+  "choices": [
+   "Odd chemical activity but no clear sign of life",
+   "Tiny living microbes growing happily in the dirt",
+   "Fossils of large ancient sea creatures in rocks",
+   "Green plants growing beside both landing sites"
+  ],
+  "answerIndex": 0,
+  "explanation": "The two Viking landers (1976) ran three biology experiments and found puzzling chemistry but no clear evidence of living things.",
+  "source": "research",
+  "url": "https://www.jpl.nasa.gov/news/viking-search-of-martian-life-completed/"
+ },
+ {
+  "id": "r017",
+  "category": "Space Missions",
+  "topic": "Mars rovers & landers",
+  "question": "What important discovery did the Spirit and Opportunity rovers make about Mars?",
+  "choices": [
+   "Liquid water once existed there long ago",
+   "Cities built by Martian life",
+   "Thick oceans covering Mars today",
+   "Active volcanoes erupting near the landing sites"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both rovers (landed 2004) found minerals and rocks that formed in water, showing Mars was once wetter. Mars's surface is cold and dry today.",
+  "source": "research",
+  "url": "https://www.nasa.gov/missions/mer/nasa-celebrates-decade-of-mars-exploration-by-spirit-opportunity/"
+ },
+ {
+  "id": "r018",
+  "category": "Space Missions",
+  "topic": "Mars rovers & landers",
+  "question": "What did Curiosity find about Gale Crater on Mars?",
+  "choices": [
+   "It once held a lake with life's ingredients",
+   "It is full of living bacteria in the rocks",
+   "It is a frozen sea of pure water ice today",
+   "It was carved out by one huge volcano"
+  ],
+  "answerIndex": 0,
+  "explanation": "Curiosity found rocks from an ancient lake with the chemical ingredients needed for life. It did not find life itself.",
+  "source": "research",
+  "url": "https://astrobiology.nasa.gov/news/ancient-lake-on-mars-was-hospitable-enough-to-support-life/"
+ },
+ {
+  "id": "r019",
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "What surprising thing did Cassini find coming from Saturn's moon Enceladus?",
+  "choices": [
+   "Geysers of ice and water vapor",
+   "Giant rivers of glowing hot lava",
+   "Thick green forests along its rings",
+   "Cities of artificial lights at night"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cassini saw plumes spraying from Enceladus's southern region, hinting at a hidden salty ocean under the ice. Io is the moon known for volcanoes.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mission/cassini/about-the-mission"
+ },
+ {
+  "id": "r020",
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "What was Galileo the first spacecraft to do at Jupiter?",
+  "choices": [
+   "Go into orbit around it",
+   "Land on its surface",
+   "Fly past it quickly",
+   "Discover its rings"
+  ],
+  "answerIndex": 0,
+  "explanation": "Galileo orbited Jupiter starting in 1995 and sent a probe into its atmosphere. Earlier spacecraft such as Pioneer 10 only flew past.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mission/galileo/"
+ },
+ {
+  "id": "r021",
+  "category": "Space Missions",
+  "topic": "Sun & inner planets",
+  "question": "What did MESSENGER discover in shadowed craters near Mercury's poles?",
+  "choices": [
+   "Water ice",
+   "Green moss",
+   "Rivers of liquid water",
+   "Gold coins"
+  ],
+  "answerIndex": 0,
+  "explanation": "Even though Mercury is close to the Sun, craters near its poles never see sunlight and stay cold enough to keep ice.",
+  "source": "research",
+  "url": "https://www.nasa.gov/image-article/water-ice-mercury/"
+ },
+ {
+  "id": "r022",
+  "category": "Space Missions",
+  "topic": "Sun & inner planets",
+  "question": "What was special about how Mariner 10 traveled to Mercury in 1974?",
+  "choices": [
+   "It used Venus's gravity to change course",
+   "It rode to Mercury on the back of a comet",
+   "It was first launched from the Moon's surface",
+   "It orbited the Sun backwards the whole way"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mariner 10 was the first spacecraft to use one planet's gravity (Venus) as a slingshot to reach another planet.",
+  "source": "research",
+  "url": "https://www.nasa.gov/image-article/mariner-10-first-mission-use-an-interplanetary-gravity-assist/"
+ },
+ {
+  "id": "r023",
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "What did scientists learn about the asteroid Ryugu from Hayabusa2's samples?",
+  "choices": [
+   "It is rich in water and carbon-based matter",
+   "It is a solid ball of shiny pure gold",
+   "It is hollow and made out of clear glass",
+   "It is covered in a thick layer of ice"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ryugu is a dark, primitive asteroid whose rocks contain water and organic matter, which helps scientists study the early solar system.",
+  "source": "research",
+  "url": "https://www.isas.jaxa.jp/en/topics/002893.html"
+ },
+ {
+  "id": "r024",
+  "category": "Space Missions",
+  "topic": "Sun & inner planets",
+  "question": "What unexpected thing has the SOHO solar observatory become famous for finding?",
+  "choices": [
+   "More than 5,000 comets",
+   "New planets near Venus",
+   "Life on the Sun",
+   "Rings around Mars"
+  ],
+  "answerIndex": 0,
+  "explanation": "SOHO was built to watch the Sun, but its coronagraph also spots comets flying close to it, often found by volunteer comet hunters.",
+  "source": "research",
+  "url": "https://science.nasa.gov/science-research/heliophysics/esa-nasa-solar-observatory-discovers-its-5000th-comet/"
+ },
+ {
+  "id": "r025",
+  "category": "Space Missions",
+  "topic": "Telescopes",
+  "question": "What did the Kepler space telescope find thousands of?",
+  "choices": [
+   "Planets around other stars",
+   "New moons around Mars",
+   "Comets near the Sun",
+   "Black holes inside Earth"
+  ],
+  "answerIndex": 0,
+  "explanation": "Kepler watched for tiny dips in starlight as planets passed in front of stars. TESS later continued the hunt across more of the sky.",
+  "source": "research",
+  "url": "https://www.nasa.gov/reference/the-transiting-exoplanet-survey-satellite/"
+ },
+ {
+  "id": "r026",
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "What milestone did Voyager 1 reach in August 2012?",
+  "choices": [
+   "It entered interstellar space",
+   "It landed on Saturn's moon Titan",
+   "It flew past Pluto and Charon",
+   "It came back home to Earth"
+  ],
+  "answerIndex": 0,
+  "explanation": "Voyager 1 crossed the heliopause, the edge of the Sun's bubble, and began traveling between the stars.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mission/voyager/voyager-1/"
+ },
+ {
+  "id": "r027",
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "What was Pioneer 10 the first spacecraft to do in the early 1970s?",
+  "choices": [
+   "Cross the asteroid belt",
+   "Land on Mars",
+   "Orbit Mercury",
+   "Visit Uranus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pioneer 10 went through the asteroid belt and then made the first close-up study of Jupiter, showing the belt could be crossed safely.",
+  "source": "research",
+  "url": "https://www.nasa.gov/image-article/45-years-ago-pioneer-10-became-first-spacecraft-pass-through-asteroid-belt/"
+ },
+ {
+  "id": "r028",
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "What famous bright feature did New Horizons reveal on Pluto's surface?",
+  "choices": [
+   "A giant heart-shaped region",
+   "A ring of tall active volcanoes",
+   "A huge blue ocean of water",
+   "A set of long straight canals"
+  ],
+  "answerIndex": 0,
+  "explanation": "The bright heart, named Tombaugh Regio, is about 1,000 miles across and made of nitrogen, carbon monoxide, and methane ices.",
+  "source": "research",
+  "url": "https://science.nasa.gov/blogs/new-horizons/2016/04/22/pluto-flyby-the-story-of-a-lifetime/"
+ },
+ {
+  "id": "r029",
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "How did the Cassini mission end in September 2017?",
+  "choices": [
+   "It plunged into Saturn's atmosphere on purpose",
+   "It landed softly on the moon Titan",
+   "It left the solar system for the stars",
+   "It crashed into the moon Enceladus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cassini was sent into Saturn so it could not crash into moons like Enceladus that might hold life.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mission/cassini/about-the-mission"
+ },
+ {
+  "id": "r030",
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "Which planet was Pioneer 11 the first spacecraft to visit in 1979?",
+  "choices": [
+   "Saturn",
+   "Uranus",
+   "Neptune",
+   "Mars"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pioneer 11 flew past Saturn, its rings, and its moons. Voyager 2 later became the only spacecraft to visit Uranus and Neptune.",
+  "source": "research",
+  "url": "https://science.nasa.gov/missions/pioneer/pioneer-11/10-things-about-pioneer-spacecraft/"
+ },
+ {
+  "id": "r031",
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "Which two planets are the only ones visited by Voyager 2 and no other spacecraft?",
+  "choices": [
+   "Uranus and Neptune",
+   "Jupiter and Saturn",
+   "Venus and Mars",
+   "Mercury and Pluto"
+  ],
+  "answerIndex": 0,
+  "explanation": "Voyager 2 flew past Uranus in 1986 and Neptune in 1989, and no other spacecraft has visited either one.",
+  "source": "research",
+  "url": "https://www.jpl.nasa.gov/missions/voyager-2/"
+ },
+ {
+  "id": "r032",
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "Which planet does the Juno spacecraft orbit, passing over its poles?",
+  "choices": [
+   "Jupiter",
+   "Saturn",
+   "Neptune",
+   "Mars"
+  ],
+  "answerIndex": 0,
+  "explanation": "Juno launched in 2011 and entered Jupiter's polar orbit on July 4, 2016. It studies the giant planet's inside, clouds, and magnetic field.",
+  "source": "research",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-juno/"
+ },
+ {
+  "id": "r033",
+  "category": "Space Missions",
+  "topic": "Mars rovers & landers",
+  "question": "What does the HiRISE camera on the Mars Reconnaissance Orbiter do?",
+  "choices": [
+   "Takes very sharp pictures of Mars from orbit",
+   "Drills into rock to collect samples on the ground",
+   "Listens for marsquakes beneath the surface",
+   "Flies through the Martian air like a helicopter"
+  ],
+  "answerIndex": 0,
+  "explanation": "HiRISE can see features about 3 feet (1 meter) wide from orbit and helps choose safe landing sites.",
+  "source": "research",
+  "url": "https://mars.nasa.gov/mro/mission/instruments/"
+ },
+ {
+  "id": "r034",
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "The Lucy spacecraft is traveling to study which group of asteroids?",
+  "choices": [
+   "Jupiter Trojans, which share Jupiter's orbit",
+   "Kuiper Belt objects out beyond Neptune",
+   "Asteroids that circle inside Mercury's orbit",
+   "Comets from the faraway Oort Cloud"
+  ],
+  "answerIndex": 0,
+  "explanation": "Lucy launched in 2021 and will visit Trojan asteroids that travel ahead of and behind Jupiter. NASA lists the flybys from 2027 to 2033.",
+  "source": "research",
+  "url": "https://science.nasa.gov/missions/lucy/nasas-lucy-spacecraft-preparing-for-its-first-asteroid-flyby/"
+ },
+ {
+  "id": "r035",
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "The Psyche spacecraft is headed to an asteroid thought to be made mostly of what?",
+  "choices": [
+   "Metal, maybe part of an old planet's core",
+   "Ice left over from a very old comet",
+   "Soft dust and fine sand all the way through",
+   "Solid rock mixed with large pockets of gas"
+  ],
+  "answerIndex": 0,
+  "explanation": "Psyche launched in October 2023, and NASA says it should reach the asteroid in August 2029. The asteroid is 30 to 60 percent metal.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mission/psyche/mission-overview/"
+ },
+ {
+  "id": "r036",
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "Europa Clipper is traveling to Jupiter to study what?",
+  "choices": [
+   "Europa, a moon that may have a salty ocean",
+   "Io, a moon covered in erupting volcanoes",
+   "Titan, a moon wrapped in thick orange haze",
+   "Jupiter's Great Red Spot storm up close"
+  ],
+  "answerIndex": 0,
+  "explanation": "Europa Clipper launched in October 2024 and, as of December 2026, NASA expects it to reach Jupiter in April 2030. Titan orbits Saturn.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mission/europa-clipper/"
+ },
+ {
+  "id": "r037",
+  "category": "Space Missions",
+  "topic": "Moon missions",
+  "question": "What did the four Artemis II astronauts do in April 2026?",
+  "choices": [
+   "Flew around the Moon and came home",
+   "Landed near the Moon's south pole",
+   "Built a small base on the Moon",
+   "Orbited Mars for ten days and returned"
+  ],
+  "answerIndex": 0,
+  "explanation": "Artemis II sent Reid Wiseman, Victor Glover, Christina Koch, and Jeremy Hansen around the Moon, splashing down on April 10, 2026. It was not a landing.",
+  "source": "research",
+  "url": "https://www.nasa.gov/gallery/artemis-ii-splashdown-and-return/"
+ },
+ {
+  "id": "r038",
+  "category": "Space Missions",
+  "topic": "Telescopes",
+  "question": "In which year was the Hubble Space Telescope launched into orbit?",
+  "choices": [
+   "1990",
+   "1969",
+   "1999",
+   "2021"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hubble launched on the Space Shuttle Discovery on April 24, 1990. The James Webb Space Telescope came much later, in 2021.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mission/hubble/observatory/"
+ },
+ {
+  "id": "r039",
+  "category": "Space Missions",
+  "topic": "Space stations",
+  "question": "In which year did astronauts begin living on the International Space Station without a break?",
+  "choices": [
+   "2000",
+   "1975",
+   "1986",
+   "2011"
+  ],
+  "answerIndex": 0,
+  "explanation": "Crews have lived aboard the ISS since November 2000, and NASA says it plans to keep operating the station through 2030.",
+  "source": "research",
+  "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+ },
+ {
+  "id": "r040",
+  "category": "Space Missions",
+  "topic": "Moon missions",
+  "question": "Chandrayaan-3, which landed near the Moon's south pole in August 2023, was launched by which country?",
+  "choices": [
+   "India",
+   "Japan",
+   "Canada",
+   "France"
+  ],
+  "answerIndex": 0,
+  "explanation": "India's ISRO landed Chandrayaan-3 on August 23, 2023, making India the fourth country to land on the Moon.",
+  "source": "research",
+  "url": "https://science.nasa.gov/mission/chandrayaan-3/"
+ }
+]

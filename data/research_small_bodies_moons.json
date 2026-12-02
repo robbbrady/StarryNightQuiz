@@ -1,0 +1,587 @@
+[
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Meteors & meteorites",
+  "question": "What do scientists call a small space rock that is still traveling through space?",
+  "choices": [
+   "Meteoroid",
+   "Meteor",
+   "Meteorite",
+   "Planetoid"
+  ],
+  "explanation": "A space rock is a meteoroid while it is still out in space. It gets a new name if it enters our air or lands.",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Meteors & meteorites",
+  "question": "What is a meteor?",
+  "choices": [
+   "The streak of light made when a space rock burns up in the air",
+   "A space rock sitting on the ground after it lands",
+   "A frozen ball of ice that circles the Sun",
+   "A rocky world between Mars and Jupiter"
+  ],
+  "explanation": "A meteor is the flash of light we call a shooting star. The rock that reaches the ground is a meteorite, not a meteor.",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Meteors & meteorites",
+  "question": "A rock from space that survives the trip through the atmosphere and lands on Earth is called a what?",
+  "choices": [
+   "Meteorite",
+   "Meteoroid",
+   "Meteor",
+   "Comet"
+  ],
+  "explanation": "Meteorites are the space rocks that make it to the ground. Meteors burn up in the sky as streaks of light.",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Asteroids",
+  "question": "Where is the main asteroid belt found?",
+  "choices": [
+   "Between the orbits of Mars and Jupiter",
+   "Between the orbits of Earth and Mars",
+   "Between the orbits of Saturn and Uranus",
+   "Beyond the orbit of Neptune"
+  ],
+  "explanation": "Most asteroids orbit the Sun in a belt between Mars and Jupiter. The icy region past Neptune is the Kuiper Belt.",
+  "url": "https://science.nasa.gov/solar-system/asteroids/facts/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Asteroids",
+  "question": "Asteroids are mostly leftover pieces from what?",
+  "choices": [
+   "The formation of the solar system about 4.6 billion years ago",
+   "A giant planet that exploded long after the dinosaurs",
+   "Moons that were thrown out of Saturn's rings",
+   "Pieces of the Sun that cooled down in space"
+  ],
+  "explanation": "Asteroids are rocky leftovers from when the planets formed. Jupiter's gravity kept a planet from forming in the belt.",
+  "url": "https://science.nasa.gov/solar-system/asteroids/facts/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Asteroids",
+  "question": "What are metal-rich M-type asteroids made mostly of?",
+  "choices": [
+   "Nickel and iron",
+   "Frozen water and dust",
+   "Liquid methane",
+   "Soft gray clay only"
+  ],
+  "explanation": "M-type asteroids are metallic, made of nickel-iron. Most common asteroids are darker and made of clay and rock.",
+  "url": "https://science.nasa.gov/solar-system/asteroids/facts/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Comets",
+  "question": "Which way does a comet's tail point?",
+  "choices": [
+   "Away from the Sun",
+   "Toward the Sun",
+   "In the direction the comet is moving",
+   "Toward the nearest planet"
+  ],
+  "explanation": "Sunlight and the solar wind push gas and dust away from the Sun. So a tail points away from the Sun, even when the comet is heading outward.",
+  "url": "https://science.nasa.gov/solar-system/comets/facts/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Comets",
+  "question": "What is the nucleus of a comet?",
+  "choices": [
+   "Its solid, frozen core of ice, gas, and dust",
+   "Its long glowing tail",
+   "The fuzzy cloud of gas around it",
+   "The bright streak seen from Earth"
+  ],
+  "explanation": "The nucleus is the solid icy center, often just a few miles across. The coma and tail form when it warms up.",
+  "url": "https://science.nasa.gov/solar-system/comets/facts/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Comets",
+  "question": "What is a comet's coma?",
+  "choices": [
+   "A cloud of gas that forms around the nucleus as it warms",
+   "A ring of rocks around the comet's tail",
+   "The icy center of the comet",
+   "A crater on the comet's surface"
+  ],
+  "explanation": "When a comet nears the Sun, its ices turn to gas and make a fuzzy cloud called the coma. The solid core inside is the nucleus.",
+  "url": "https://science.nasa.gov/solar-system/comets/facts/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Comets",
+  "question": "About how often does Halley's Comet return to the inner solar system?",
+  "choices": [
+   "Every 76 years or so",
+   "Every 7 years or so",
+   "Every 760 years or so",
+   "Every year in August"
+  ],
+  "explanation": "Halley's Comet comes back about every 76 years. It was last seen in 1986 and should return in 2061.",
+  "url": "https://science.nasa.gov/solar-system/comets/1p-halley"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Meteors & meteorites",
+  "question": "In which month do the Perseid meteors usually peak?",
+  "choices": [
+   "August",
+   "February",
+   "May",
+   "October"
+  ],
+  "explanation": "The Perseids peak around August 12 each year. They happen when Earth passes through dust left by Comet Swift-Tuttle.",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Meteors & meteorites",
+  "question": "What causes most meteor showers, like the Perseids?",
+  "choices": [
+   "Earth passing through a trail of bits left behind by a comet",
+   "The Moon hitting small asteroids",
+   "Stars falling out of the sky",
+   "Jupiter's storms throwing rocks at Earth"
+  ],
+  "explanation": "Comets leave dusty trails. When Earth crosses one, the bits burn up as many meteors. The Geminids are an exception, coming from an asteroid named Phaethon.",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "What makes an object a dwarf planet instead of a full planet?",
+  "choices": [
+   "It has not cleared other debris out of its orbit",
+   "It is not round",
+   "It does not orbit the Sun",
+   "It has no moons"
+  ],
+  "explanation": "Dwarf planets orbit the Sun and are nearly round, but they have not cleared their orbit of other objects.",
+  "url": "https://science.nasa.gov/dwarf-planets/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "Which dwarf planet is found in the asteroid belt between Mars and Jupiter?",
+  "choices": [
+   "Ceres",
+   "Pluto",
+   "Eris",
+   "Makemake"
+  ],
+  "explanation": "Ceres is the only dwarf planet in the inner solar system. The other four are far out beyond Neptune.",
+  "url": "https://science.nasa.gov/dwarf-planets/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "Which of these is a dwarf planet found beyond Neptune?",
+  "choices": [
+   "Makemake",
+   "Ceres",
+   "Vesta",
+   "Phobos"
+  ],
+  "explanation": "Makemake orbits in the Kuiper Belt past Neptune. Ceres is closer in, and Vesta is an asteroid.",
+  "url": "https://science.nasa.gov/dwarf-planets/makemake/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "What is Charon?",
+  "choices": [
+   "Pluto's largest moon, about half Pluto's size",
+   "A dwarf planet near Eris",
+   "A comet that visits Pluto",
+   "A ring around Pluto"
+  ],
+  "explanation": "Charon is so big compared with Pluto that they lock faces toward each other. It is the largest of Pluto's five moons.",
+  "url": "https://science.nasa.gov/dwarf-planets/pluto/moons/charon/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "Which dwarf planet has slightly more mass than Pluto even though it is about the same size?",
+  "choices": [
+   "Eris",
+   "Haumea",
+   "Ceres",
+   "Makemake"
+  ],
+  "explanation": "Eris is about Pluto's size but a little heavier. Finding it helped lead to Pluto's 2006 reclassification.",
+  "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "Which dwarf planet is shaped like a football because it spins very fast?",
+  "choices": [
+   "Haumea",
+   "Ceres",
+   "Pluto",
+   "Eris"
+  ],
+  "explanation": "Haumea turns about once every 4 hours, and the spin stretches it into an oval.",
+  "url": "https://science.nasa.gov/dwarf-planets/haumea/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "Which NASA spacecraft was the first to visit a dwarf planet when it reached Ceres in 2015?",
+  "choices": [
+   "Dawn",
+   "New Horizons",
+   "Voyager 2",
+   "Cassini"
+  ],
+  "explanation": "Dawn orbited Ceres and was the first spacecraft to orbit a dwarf planet. New Horizons flew past Pluto.",
+  "url": "https://science.nasa.gov/dwarf-planets/ceres/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Dwarf planets",
+  "question": "Which object was called a planet until 2006, when it became a dwarf planet?",
+  "choices": [
+   "Pluto",
+   "Ceres",
+   "Neptune",
+   "Triton"
+  ],
+  "explanation": "In 2006 the IAU set new rules, and Pluto did not meet the part about clearing its orbit.",
+  "url": "https://science.nasa.gov/dwarf-planets/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Kuiper Belt & Oort Cloud",
+  "question": "Where is the Kuiper Belt?",
+  "choices": [
+   "Beyond Neptune's orbit",
+   "Between Mars and Jupiter",
+   "Between Earth and Venus",
+   "Around Jupiter"
+  ],
+  "explanation": "The Kuiper Belt is a doughnut-shaped zone of icy bodies starting around 30 times Earth's distance from the Sun, past Neptune.",
+  "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Kuiper Belt & Oort Cloud",
+  "question": "What is the shape of the Oort Cloud?",
+  "choices": [
+   "A huge spherical shell around the solar system",
+   "A flat disk like a pancake",
+   "A thin ring around Saturn",
+   "A long tail behind the Sun"
+  ],
+  "explanation": "The Oort Cloud is like a giant icy bubble surrounding everything. The Kuiper Belt is the flat, doughnut-like one.",
+  "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Kuiper Belt & Oort Cloud",
+  "question": "Short-period comets, which circle the Sun in under 200 years, mostly come from which region?",
+  "choices": [
+   "The Kuiper Belt",
+   "The asteroid belt",
+   "The Oort Cloud",
+   "The Sun's corona"
+  ],
+  "explanation": "The Kuiper Belt supplies short-period comets. The faraway Oort Cloud sends long-period comets that can take far longer.",
+  "url": "https://science.nasa.gov/solar-system/comets/facts/"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Kuiper Belt & Oort Cloud",
+  "question": "What is the heliosphere?",
+  "choices": [
+   "A giant bubble around the Sun made by the solar wind",
+   "The Sun's bright outer atmosphere",
+   "A ring of comets past Neptune",
+   "The gas around Earth"
+  ],
+  "explanation": "The solar wind blows out a bubble that goes far past the planets. Its edge is called the heliopause.",
+  "url": "https://www.nasa.gov/mission_pages/sunearth/science/heliosphere.html"
+ },
+ {
+  "category": "Small Bodies & Dwarf Planets",
+  "topic": "Kuiper Belt & Oort Cloud",
+  "question": "Which Kuiper Belt object did New Horizons fly past on January 1, 2019, after visiting Pluto?",
+  "choices": [
+   "Arrokoth",
+   "Haumea",
+   "Charon",
+   "Phaethon"
+  ],
+  "explanation": "Arrokoth looks like two snowball-like lobes stuck together. It is the most distant object explored by a spacecraft so far.",
+  "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Mars & Neptune moons",
+  "question": "Which of Mars's moons circles the planet three times a day?",
+  "choices": [
+   "Phobos",
+   "Deimos",
+   "Titan",
+   "Triton"
+  ],
+  "explanation": "Phobos is so close to Mars that it zips around very fast. Deimos is farther out and takes about 30 hours.",
+  "url": "https://science.nasa.gov/mars/moons/phobos/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Mars & Neptune moons",
+  "question": "Which Mars moon is smaller and looks a bit smoother, with some craters partly filled in?",
+  "choices": [
+   "Deimos",
+   "Phobos",
+   "Europa",
+   "Mimas"
+  ],
+  "explanation": "Deimos is only about 15 km long, and it looks smoother than Phobos.",
+  "url": "https://science.nasa.gov/mars/moons/deimos/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Mars & Neptune moons",
+  "question": "How would you describe the shape of Mars's two moons?",
+  "choices": [
+   "Small and lumpy, like potatoes",
+   "Perfectly round like marbles",
+   "Long and thin like needles",
+   "Flat like pancakes"
+  ],
+  "explanation": "Phobos and Deimos are too small for gravity to pull them into balls, so they are irregular and lumpy.",
+  "url": "https://science.nasa.gov/mars/moons/deimos/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Mars & Neptune moons",
+  "question": "What may eventually happen to Phobos as it slowly moves closer to Mars?",
+  "choices": [
+   "It may crash into Mars or break up into a ring",
+   "It will fly away from Mars",
+   "It will turn into a planet",
+   "It will stop moving"
+  ],
+  "explanation": "Phobos gets about 6 feet closer each century. In about 50 million years it may hit Mars or become a ring.",
+  "url": "https://science.nasa.gov/mars/moons/phobos/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Mars & Neptune moons",
+  "question": "What is unusual about the orbit of Neptune's moon Triton?",
+  "choices": [
+   "It orbits backward, opposite to Neptune's spin",
+   "It orbits Neptune once a day",
+   "It crosses Neptune's rings",
+   "It orbits far above the planet's poles only"
+  ],
+  "explanation": "Triton's backward orbit is called retrograde. Almost all other large moons orbit the same way their planet spins.",
+  "url": "https://science.nasa.gov/neptune/moons/triton/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Mars & Neptune moons",
+  "question": "Where did scientists think Triton came from?",
+  "choices": [
+   "It was a Kuiper Belt object captured by Neptune",
+   "It was born out of Neptune's rings",
+   "It broke off from Earth",
+   "It came from the asteroid belt"
+  ],
+  "explanation": "Triton's backward orbit hints that Neptune's gravity captured it from the Kuiper Belt long ago.",
+  "url": "https://science.nasa.gov/neptune/moons/triton/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Mars & Neptune moons",
+  "question": "What did Voyager 2 spot on Triton in 1989?",
+  "choices": [
+   "Active geysers",
+   "Giant oceans of water",
+   "Thick green forests",
+   "Dozens of rings"
+  ],
+  "explanation": "Voyager 2 found geysers erupting on Triton, even though its surface is extremely cold, about -235 degrees C.",
+  "url": "https://science.nasa.gov/neptune/moons/triton/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Jupiter's moons",
+  "question": "Which of Jupiter's moons is the most volcanic place in the solar system?",
+  "choices": [
+   "Io",
+   "Europa",
+   "Ganymede",
+   "Callisto"
+  ],
+  "explanation": "Io has hundreds of volcanoes. Europa is icy, and Callisto is covered in craters.",
+  "url": "https://science.nasa.gov/jupiter/moons/io/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Jupiter's moons",
+  "question": "Which Jupiter moon has a salty ocean hiding under an icy shell?",
+  "choices": [
+   "Europa",
+   "Io",
+   "Callisto",
+   "Hyperion"
+  ],
+  "explanation": "Europa has strong evidence for a saltwater ocean below its ice. Io has volcanoes instead.",
+  "url": "https://science.nasa.gov/jupiter/moons/europa/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Jupiter's moons",
+  "question": "Which moon is the largest in the whole solar system?",
+  "choices": [
+   "Ganymede",
+   "Titan",
+   "Callisto",
+   "The Moon"
+  ],
+  "explanation": "Ganymede is bigger than the planet Mercury. Titan is Saturn's largest moon but is second to Ganymede.",
+  "url": "https://science.nasa.gov/jupiter/moons/ganymede/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Jupiter's moons",
+  "question": "What special feature does Ganymede have that no other known moon has?",
+  "choices": [
+   "Its own magnetic field",
+   "A ring system",
+   "A thick orange atmosphere",
+   "A backward orbit"
+  ],
+  "explanation": "Ganymede is the only known moon with its own magnetic field, which makes auroras near its poles.",
+  "url": "https://science.nasa.gov/jupiter/moons/ganymede/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Jupiter's moons",
+  "question": "Which Jupiter moon is covered with so many craters that it is the most heavily cratered object in the solar system?",
+  "choices": [
+   "Callisto",
+   "Io",
+   "Europa",
+   "Ganymede"
+  ],
+  "explanation": "Callisto's surface is peppered with old impact craters. Io's volcanoes keep its surface looking new.",
+  "url": "https://science.nasa.gov/jupiter/moons/callisto/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Jupiter's moons",
+  "question": "Which NASA spacecraft launched in October 2024 to study whether Europa could support life?",
+  "choices": [
+   "Europa Clipper",
+   "Dawn",
+   "Cassini",
+   "New Horizons"
+  ],
+  "explanation": "Europa Clipper is heading to Jupiter to study the ocean world Europa. Cassini studied Saturn.",
+  "url": "https://science.nasa.gov/jupiter/moons/europa/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Saturn's moons",
+  "question": "Which Saturn moon looks like the Death Star because of its giant crater named Herschel?",
+  "choices": [
+   "Mimas",
+   "Hyperion",
+   "Iapetus",
+   "Enceladus"
+  ],
+  "explanation": "Herschel is about 80 miles wide, a third of Mimas's face. It makes the moon look like the Death Star.",
+  "url": "https://science.nasa.gov/saturn/moons/mimas/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Saturn's moons",
+  "question": "Which Saturn moon shoots geysers of water vapor and ice into space?",
+  "choices": [
+   "Enceladus",
+   "Mimas",
+   "Titan",
+   "Hyperion"
+  ],
+  "explanation": "Enceladus has jets of water and ice from a salty ocean under its icy shell. Cassini flew through them.",
+  "url": "https://science.nasa.gov/saturn/moons/enceladus/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Saturn's moons",
+  "question": "Which Saturn moon looks like a sponge and tumbles unpredictably as it orbits?",
+  "choices": [
+   "Hyperion",
+   "Titan",
+   "Mimas",
+   "Enceladus"
+  ],
+  "explanation": "Hyperion is potato-shaped with a punched-in surface like a sponge. Its odd shape makes it tumble.",
+  "url": "https://science.nasa.gov/saturn/moons/hyperion/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Saturn's moons",
+  "question": "Which Saturn moon is two-toned, with one very dark side and one bright side?",
+  "choices": [
+   "Iapetus",
+   "Enceladus",
+   "Titan",
+   "Mimas"
+  ],
+  "explanation": "Iapetus has a coal-dark front side and a much brighter back side. It also has a tall ridge along its equator.",
+  "url": "https://science.nasa.gov/saturn/moons/iapetus/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Saturn's moons",
+  "question": "Which is the only moon with a thick atmosphere?",
+  "choices": [
+   "Titan",
+   "Ganymede",
+   "Triton",
+   "Io"
+  ],
+  "explanation": "Titan, Saturn's biggest moon, has a thick hazy atmosphere. Other moons have little or no air.",
+  "url": "https://science.nasa.gov/saturn/moons/titan/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Saturn's moons",
+  "question": "What fills the lakes and seas on Saturn's moon Titan?",
+  "choices": [
+   "Liquid methane and ethane",
+   "Water like on Earth",
+   "Melted rock",
+   "Liquid sulfur"
+  ],
+  "explanation": "Titan is so cold that methane and ethane stay liquid on the surface and act like water does on Earth.",
+  "url": "https://science.nasa.gov/saturn/moons/titan/"
+ },
+ {
+  "category": "Moons",
+  "topic": "Saturn's moons",
+  "question": "What strange feature runs along the middle of Iapetus, like a mountain wall?",
+  "choices": [
+   "A tall ridge around its equator",
+   "A giant canyon over its poles",
+   "A set of volcanoes",
+   "A ring of water"
+  ],
+  "explanation": "A band of mountains about 6 miles high circles Iapetus's equator. Scientists are still debating how it formed.",
+  "url": "https://science.nasa.gov/saturn/moons/iapetus/"
+ }
+]

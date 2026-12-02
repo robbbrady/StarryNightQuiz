@@ -1,0 +1,587 @@
+[
+ {
+  "category": "Earth, Moon & Sun",
+  "topic": "Orbital mechanics",
+  "question": "What causes day and night on Earth?",
+  "choices": [
+   "Earth spinning on its axis",
+   "Earth going around the Sun",
+   "The Moon blocking sunlight",
+   "The Sun turning on and off"
+  ],
+  "explanation": "Earth spins (rotates) once about every 24 hours, so each place on Earth turns toward the Sun and then away from it.",
+  "url": "https://science.nasa.gov/earth/facts/"
+ },
+ {
+  "category": "Earth, Moon & Sun",
+  "topic": "Orbital mechanics",
+  "question": "What do we call Earth's trip once around the Sun, which takes about one year?",
+  "choices": [
+   "Revolution",
+   "Rotation",
+   "Eclipse",
+   "Phase"
+  ],
+  "explanation": "Going around the Sun is a revolution. Rotation is the spinning of Earth on its own axis, which makes a day.",
+  "url": "https://science.nasa.gov/earth/facts/"
+ },
+ {
+  "category": "Earth, Moon & Sun",
+  "topic": "Orbital mechanics",
+  "question": "Earth takes about 365 and a quarter days to orbit the Sun. What do we add to the calendar about every four years to make up for the extra part?",
+  "choices": [
+   "One extra day",
+   "One extra month",
+   "One extra hour",
+   "One extra week"
+  ],
+  "explanation": "The extra quarter days add up to about one day every four years, which is why we have a leap day in a leap year.",
+  "url": "https://spaceplace.nasa.gov/leap-year/sp"
+ },
+ {
+  "category": "Earth, Moon & Sun",
+  "topic": "Seasons",
+  "question": "What is the main cause of Earth's seasons?",
+  "choices": [
+   "Earth's tilted axis",
+   "Earth's distance from the Sun",
+   "The Moon's pull on Earth",
+   "Clouds blocking the Sun"
+  ],
+  "explanation": "Earth's axis is tilted, so different parts of Earth get the Sun's most direct rays at different times of year. Distance from the Sun is not the cause.",
+  "url": "https://spaceplace.nasa.gov/seasons/en/"
+ },
+ {
+  "category": "Earth, Moon & Sun",
+  "topic": "Seasons",
+  "question": "When it is summer in the Northern Hemisphere in June, what season is it in the Southern Hemisphere?",
+  "choices": [
+   "Winter",
+   "Summer",
+   "Spring",
+   "Fall"
+  ],
+  "explanation": "The hemispheres have opposite seasons. In June the North Pole tilts toward the Sun, so the south tilts away and has winter.",
+  "url": "https://spaceplace.nasa.gov/seasons/en/"
+ },
+ {
+  "category": "Earth, Moon & Sun",
+  "topic": "Seasons",
+  "question": "Earth is closest to the Sun in January. What season is it in the Northern Hemisphere then?",
+  "choices": [
+   "Winter",
+   "Summer",
+   "Spring",
+   "Fall"
+  ],
+  "explanation": "It is winter in the north because it is tilted away from the Sun, even though Earth is a little closer to it. Tilt, not distance, makes the seasons.",
+  "url": "https://spaceplace.nasa.gov/seasons/en/"
+ },
+ {
+  "category": "Earth, Moon & Sun",
+  "topic": "Seasons",
+  "question": "What is special about the June solstice in the Northern Hemisphere?",
+  "choices": [
+   "It has the longest day of the year",
+   "It has the shortest day of the year",
+   "Day and night are equal",
+   "The Sun does not rise at all"
+  ],
+  "explanation": "On the June solstice the Northern Hemisphere is tilted most toward the Sun, giving it the longest daytime of the year. Equal day and night happens at an equinox.",
+  "url": "https://www.nasa.gov/blogs/watch-the-skies/2021/06/17/june-solstice-brings-summer-winter-seasons/"
+ },
+ {
+  "category": "Earth, Moon & Sun",
+  "topic": "Moon phases",
+  "question": "Which Moon phase comes right after the waxing crescent?",
+  "choices": [
+   "First quarter",
+   "Full Moon",
+   "Waning gibbous",
+   "New Moon"
+  ],
+  "explanation": "The order is new, waxing crescent, first quarter, waxing gibbous, then full. Waxing means the lit part is growing.",
+  "url": "https://science.nasa.gov/moon/moon-phases/"
+ },
+ {
+  "category": "Earth, Moon & Sun",
+  "topic": "Moon phases",
+  "question": "After a full Moon, the lit part of the Moon gets smaller each night. What is this called?",
+  "choices": [
+   "Waning",
+   "Waxing",
+   "Orbiting",
+   "Eclipsing"
+  ],
+  "explanation": "Waning means shrinking, and the Moon wanes from full back to new. Waxing is when the lit part grows.",
+  "url": "https://science.nasa.gov/moon/moon-phases/"
+ },
+ {
+  "category": "Earth, Moon & Sun",
+  "topic": "Moon phases",
+  "question": "About how many days does it take for the Moon to go through all its phases, from one new Moon to the next?",
+  "choices": [
+   "About 29.5 days",
+   "About 7 days",
+   "About 365 days",
+   "About 24 hours"
+  ],
+  "explanation": "The phases repeat about every 29.5 days. Seven days is only the time from one main phase to the next, such as new to first quarter.",
+  "url": "https://science.nasa.gov/moon/moon-phases/"
+ },
+ {
+  "category": "Earth, Moon & Sun",
+  "topic": "Moon phases",
+  "question": "Why do we always see the same side of the Moon from Earth?",
+  "choices": [
+   "It spins once each time it orbits Earth",
+   "It does not spin at all",
+   "The far side is always dark",
+   "Earth blocks the other side"
+  ],
+  "explanation": "The Moon turns exactly once per orbit, so the same face points at us. The far side gets sunlight too, we just cannot see it.",
+  "url": "https://science.nasa.gov/moon/facts/"
+ },
+ {
+  "category": "Earth, Moon & Sun",
+  "topic": "Eclipses",
+  "question": "During which Moon phase can a solar eclipse happen?",
+  "choices": [
+   "New Moon",
+   "Full Moon",
+   "First quarter",
+   "Third quarter"
+  ],
+  "explanation": "A solar eclipse happens when the Moon passes between Earth and the Sun, which is at new Moon.",
+  "url": "https://science.nasa.gov/resource/why-dont-we-have-a-solar-eclipse-every-month"
+ },
+ {
+  "category": "Earth, Moon & Sun",
+  "topic": "Eclipses",
+  "question": "What happens during a lunar eclipse?",
+  "choices": [
+   "Earth's shadow falls on the Moon",
+   "The Moon's shadow falls on Earth",
+   "The Moon moves in front of the Sun",
+   "The Sun's light switches off"
+  ],
+  "explanation": "At full Moon, Earth can line up between the Sun and Moon, and Earth's shadow dims the Moon.",
+  "url": "https://science.nasa.gov/eclipses/types/"
+ },
+ {
+  "category": "Earth, Moon & Sun",
+  "topic": "Eclipses",
+  "question": "Why don't we get a solar eclipse at every new Moon?",
+  "choices": [
+   "The Moon's orbit is tilted a little",
+   "The Moon is too small to ever line up",
+   "The Sun moves out of the way",
+   "Earth stops spinning for a while"
+  ],
+  "explanation": "The Moon's orbit is tilted about 5 degrees, so its shadow usually misses Earth. Eclipses only happen when the lineup is just right.",
+  "url": "https://science.nasa.gov/resource/why-dont-we-have-a-solar-eclipse-every-month"
+ },
+ {
+  "category": "Earth, Moon & Sun",
+  "topic": "Eclipses",
+  "question": "What is the umbra of an eclipse shadow?",
+  "choices": [
+   "The darkest center of the shadow",
+   "The bright ring around the Sun",
+   "The lighter outer part of the shadow",
+   "The glow of the Moon"
+  ],
+  "explanation": "The umbra is the dark center where the light is fully blocked. The lighter outer shadow is the penumbra, where you see a partial eclipse.",
+  "url": "https://www.nasa.gov/blogs/watch-the-skies/2017/07/14/total-solar-eclipse-the-physics-of-light/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which planet is closest to the Sun?",
+  "choices": [
+   "Mercury",
+   "Venus",
+   "Mars",
+   "Earth"
+  ],
+  "explanation": "Mercury is the closest planet to the Sun, only about 36 million miles away on average.",
+  "url": "https://science.nasa.gov/mercury/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which planet comes right after Earth when counting out from the Sun?",
+  "choices": [
+   "Mars",
+   "Venus",
+   "Jupiter",
+   "Mercury"
+  ],
+  "explanation": "The order is Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. Venus is before Earth.",
+  "url": "https://science.nasa.gov/solar-system/planets/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which planet is the farthest from the Sun?",
+  "choices": [
+   "Neptune",
+   "Uranus",
+   "Saturn",
+   "Pluto"
+  ],
+  "explanation": "Neptune is the eighth and most distant planet. Pluto is a dwarf planet.",
+  "url": "https://science.nasa.gov/solar-system/planets/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which planet is the largest in our solar system?",
+  "choices": [
+   "Jupiter",
+   "Saturn",
+   "Neptune",
+   "Earth"
+  ],
+  "explanation": "Jupiter is the biggest planet, about 11 times as wide as Earth. Saturn is second largest.",
+  "url": "https://science.nasa.gov/jupiter/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which is the smallest planet in our solar system?",
+  "choices": [
+   "Mercury",
+   "Mars",
+   "Venus",
+   "Neptune"
+  ],
+  "explanation": "Mercury is the smallest planet, only a little bigger than Earth's Moon.",
+  "url": "https://science.nasa.gov/mercury/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which planet is almost the same size as Earth?",
+  "choices": [
+   "Venus",
+   "Mars",
+   "Mercury",
+   "Uranus"
+  ],
+  "explanation": "Venus is about 7,521 miles across and Earth is 7,926, so Venus is Earth's size twin. Mars is much smaller.",
+  "url": "https://science.nasa.gov/venus/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which of these is a rocky, terrestrial planet?",
+  "choices": [
+   "Mars",
+   "Jupiter",
+   "Saturn",
+   "Neptune"
+  ],
+  "explanation": "The four inner planets, Mercury, Venus, Earth and Mars, are rocky with solid surfaces. The big outer planets have no hard surface.",
+  "url": "https://science.nasa.gov/solar-system/planets/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Jupiter and Saturn are called gas giants. What are they mostly made of?",
+  "choices": [
+   "Hydrogen and helium",
+   "Solid rock",
+   "Frozen water only",
+   "Iron and nickel"
+  ],
+  "explanation": "Jupiter and Saturn are mostly hydrogen and helium, like the Sun, with no hard surface to stand on.",
+  "url": "https://science.nasa.gov/jupiter/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet order & size",
+  "question": "Which two planets are called ice giants?",
+  "choices": [
+   "Uranus and Neptune",
+   "Jupiter and Saturn",
+   "Mars and Venus",
+   "Mercury and Earth"
+  ],
+  "explanation": "Uranus and Neptune are the ice giants. Most of their mass is hot, dense icy fluid over a small rocky core.",
+  "url": "https://science.nasa.gov/uranus/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which planet is the hottest, with a surface around 870 degrees Fahrenheit?",
+  "choices": [
+   "Venus",
+   "Mercury",
+   "Mars",
+   "Jupiter"
+  ],
+  "explanation": "Venus is the hottest planet because its thick air traps heat. Mercury is closer to the Sun but has no air to hold heat in.",
+  "url": "https://science.nasa.gov/venus/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which planet has the longest day, taking about 243 Earth days to spin once?",
+  "choices": [
+   "Venus",
+   "Mercury",
+   "Neptune",
+   "Saturn"
+  ],
+  "explanation": "Venus spins very slowly, so one day on Venus lasts about 243 Earth days.",
+  "url": "https://science.nasa.gov/venus/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "On Venus, a day is longer than what?",
+  "choices": [
+   "Its own year",
+   "Earth's year",
+   "Mercury's day",
+   "A week on Mars"
+  ],
+  "explanation": "Venus takes about 243 Earth days to spin once but only about 225 Earth days to orbit the Sun, so its day is longer than its year.",
+  "url": "https://science.nasa.gov/venus/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which planet has the longest year, about 165 Earth years long?",
+  "choices": [
+   "Neptune",
+   "Saturn",
+   "Uranus",
+   "Jupiter"
+  ],
+  "explanation": "Neptune is the farthest planet from the Sun, so it takes about 165 Earth years to go around once.",
+  "url": "https://science.nasa.gov/neptune/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which planet has the most known moons? (as of 2025)",
+  "choices": [
+   "Saturn",
+   "Jupiter",
+   "Uranus",
+   "Mars"
+  ],
+  "explanation": "Saturn has more confirmed moons than any other planet: NASA counted 274 in March 2025 and 293 by August 2026. The number keeps growing as new ones are found.",
+  "url": "https://science.nasa.gov/saturn/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which planet has the biggest swing between daytime and nighttime temperatures, from about 800 F to about -290 F?",
+  "choices": [
+   "Mercury",
+   "Venus",
+   "Earth",
+   "Jupiter"
+  ],
+  "explanation": "Mercury has almost no air to hold in heat, so it gets very hot in daytime and very cold at night.",
+  "url": "https://science.nasa.gov/mercury/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which of these planets has no moons at all?",
+  "choices": [
+   "Mercury",
+   "Mars",
+   "Neptune",
+   "Uranus"
+  ],
+  "explanation": "Mercury has no moons, and neither does Venus. Mars has two, and Uranus and Neptune have many.",
+  "url": "https://science.nasa.gov/mercury/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which planet has the shortest day, spinning around in about 10 hours?",
+  "choices": [
+   "Jupiter",
+   "Earth",
+   "Mercury",
+   "Neptune"
+  ],
+  "explanation": "Jupiter is the biggest planet but spins the fastest, with a day of about 9.9 hours.",
+  "url": "https://science.nasa.gov/jupiter/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "About how long is one year on Mars?",
+  "choices": [
+   "About 687 Earth days",
+   "About 88 Earth days",
+   "About 365 Earth days",
+   "About 12 Earth years"
+  ],
+  "explanation": "Mars is farther from the Sun than Earth, so it takes about 687 Earth days to orbit once.",
+  "url": "https://science.nasa.gov/mars/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "A photo shows a giant storm, wider than Earth, called the Great Red Spot. Which planet is it?",
+  "choices": [
+   "Jupiter",
+   "Mars",
+   "Saturn",
+   "Neptune"
+  ],
+  "explanation": "The Great Red Spot is a huge storm on Jupiter that has been seen for over 300 years. Mars is red but has no giant spot.",
+  "url": "https://science.nasa.gov/jupiter/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Which planet has a giant canyon called Valles Marineris?",
+  "choices": [
+   "Mars",
+   "Venus",
+   "Mercury",
+   "Earth"
+  ],
+  "explanation": "Valles Marineris on Mars is the biggest canyon in the solar system, about 2,400 miles long.",
+  "url": "https://science.nasa.gov/mars/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Olympus Mons, the tallest known volcano in the solar system, is on which planet?",
+  "choices": [
+   "Mars",
+   "Earth",
+   "Venus",
+   "Jupiter"
+  ],
+  "explanation": "Olympus Mons on Mars is more than 25 miles tall, much taller than Mount Everest.",
+  "url": "https://science.nasa.gov/mars/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "What are Saturn's bright rings mostly made of?",
+  "choices": [
+   "Chunks of ice and rock",
+   "Solid gold",
+   "Clouds of gas",
+   "Liquid water"
+  ],
+  "explanation": "Saturn's rings are billions of small pieces of ice and rock, some tiny and some big, all orbiting the planet.",
+  "url": "https://science.nasa.gov/saturn/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Which planet is so light for its size that it could float in a giant bathtub?",
+  "choices": [
+   "Saturn",
+   "Earth",
+   "Mars",
+   "Mercury"
+  ],
+  "explanation": "Saturn is the only planet less dense than water, because it is mostly light hydrogen and helium.",
+  "url": "https://science.nasa.gov/saturn/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Which planet looks like it spins on its side because it is tipped over almost 98 degrees?",
+  "choices": [
+   "Uranus",
+   "Mars",
+   "Jupiter",
+   "Mercury"
+  ],
+  "explanation": "Uranus is tilted so far it rolls around the Sun like a ball on its side. Earth is tilted only a little.",
+  "url": "https://science.nasa.gov/uranus/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Which planet is a deep blue color because of methane gas in its air?",
+  "choices": [
+   "Neptune",
+   "Mars",
+   "Mercury",
+   "Jupiter"
+  ],
+  "explanation": "Methane absorbs red light and reflects blue light. Uranus has methane too but looks paler blue-green.",
+  "url": "https://science.nasa.gov/neptune/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Which planet is covered in thick clouds that hide its surface?",
+  "choices": [
+   "Venus",
+   "Mars",
+   "Mercury",
+   "Earth"
+  ],
+  "explanation": "Venus is wrapped in thick clouds of sulfuric acid that we cannot see through. Mercury has no clouds because it has almost no air.",
+  "url": "https://science.nasa.gov/venus/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Which planet looks gray and covered with craters, much like our Moon?",
+  "choices": [
+   "Mercury",
+   "Neptune",
+   "Venus",
+   "Jupiter"
+  ],
+  "explanation": "Mercury has been hit by many space rocks over billions of years, leaving a crater-covered surface like the Moon.",
+  "url": "https://science.nasa.gov/mercury/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet ID",
+  "question": "Why does Mars look red?",
+  "choices": [
+   "Rusty iron in its dirt and dust",
+   "It is covered in red lava",
+   "It is very close to the Sun",
+   "Red oceans cover it"
+  ],
+  "explanation": "Iron in Martian rock and dust has rusted, which gives the planet its red look from far away.",
+  "url": "https://science.nasa.gov/mars/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which planet has the fastest winds in the solar system, over 1,200 miles per hour?",
+  "choices": [
+   "Neptune",
+   "Earth",
+   "Mars",
+   "Venus"
+  ],
+  "explanation": "Neptune has the strongest winds of any planet, much faster than the winds on Jupiter or Earth.",
+  "url": "https://science.nasa.gov/neptune/facts/"
+ },
+ {
+  "category": "Planets",
+  "topic": "Planet extremes",
+  "question": "Which is the only planet known to have liquid water on its surface?",
+  "choices": [
+   "Earth",
+   "Mars",
+   "Venus",
+   "Mercury"
+  ],
+  "explanation": "Earth's oceans cover about 71 percent of its surface. Mars has ice and dry riverbeds, but no pools of liquid water on top.",
+  "url": "https://science.nasa.gov/earth/facts/"
+ }
+]

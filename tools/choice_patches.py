@@ -1,0 +1,27 @@
+"""Distractor rewrites so the correct answer is not obviously the longest choice.
+Keyed by question text: (new_correct_or_None, [3 wrong choices]). Facts are unchanged."""
+PATCHES = {
+"Which spacecraft has flown through the Sun's outer atmosphere, the corona, closer than any spacecraft before it?": (None, ["SOHO solar observatory", "Hubble Space Telescope", "Dawn asteroid orbiter"]),
+"What is a galaxy?": (None, ["A single very large star that glows brightly", "A big cloud of dust around one comet", "A group of planets circling one star"]),
+"The north celestial pole is:": (None, ["The bright star Sirius in the south", "The point straight overhead at your location", "The spot where the Sun sets each day"]),
+"The horizon is:": (None, ["The point in the sky straight above you", "The path the Sun takes across the sky", "A line running through both celestial poles"]),
+"What makes an object a dwarf planet instead of a full planet?": (None, ["It is not round like the planets are", "It does not orbit around the Sun at all", "It has no moons circling around it"]),
+"Orion's three-star belt points toward which two bright stars?": (None, ["Antares (left) and Spica (right) low down", "Castor and Pollux (both straight up)", "Vega and Deneb (both low in the north)"]),
+"What is Charon?": (None, ["A dwarf planet orbiting near the star Eris", "A comet that passes by Pluto every year", "A thin ring of ice circling around Pluto"]),
+"A globular cluster is:": (None, ["A glowing cloud of gas where stars form", "A flat spiral of stars, gas and dust", "A group of planets around one star"]),
+"The ecliptic is:": (None, ["Earth's equator projected out onto the sky", "The north-south line through the zenith", "The shadow the Moon casts during an eclipse"]),
+"The celestial equator is:": (None, ["The Sun's apparent yearly path through the stars", "The line where the sky meets the ground", "The north-south line through the zenith"]),
+"Polaris is famous because it:": (None, ["Is the brightest star in the whole sky", "Is the closest star to our Sun", "Moves across the sky faster than the others"]),
+"Which constellations lie along the ecliptic?": ("The zodiac constellations, like Taurus and Leo", None),
+"Why do different constellations show in different seasons?": (None, ["The stars orbit around the Sun each year", "The stars switch on and off in a cycle", "The Moon blocks different stars in each season"]),
+"How do you use the Big Dipper to find Polaris?": (None, ["Follow the handle straight down to the horizon", "Draw a line from the middle of the handle outward", "Follow the three stars of the handle upward"]),
+"Where is Draco in the sky?": (None, ["Just below Orion's belt in the winter sky", "Right next to the Pleiades in Taurus", "Along the southern horizon in summer"]),
+"The Big Dipper is best described as:": (None, ["A full constellation all by itself", "A star cluster like the Pleiades", "A small galaxy near Andromeda"]),
+"Why is the celestial sphere only a model?": (None, ["All the stars are exactly the same distance", "Earth is flat so a ball cannot work", "The Moon sits at the center of the sphere"]),
+"What may eventually happen to Phobos as it slowly moves closer to Mars?": (None, ["It will fly away from Mars and escape", "It will grow bigger and become a planet", "It will stop moving and stay in place"]),
+"What is the shape of the Oort Cloud?": (None, ["A flat disk shaped like a big pancake", "A thin ring of ice circling around Saturn", "A long glowing tail stretching behind the Sun"]),
+"What is the heliosphere?": (None, ["The Sun's bright outer atmosphere, the corona", "A ring of icy comets past Neptune", "The layer of gas that surrounds our Earth"]),
+"What causes most meteor showers, like the Perseids?": (None, ["The Moon crashing into small asteroids in orbit", "Stars burning out and falling to the ground", "Jupiter's storms throwing rocks out into space"]),
+"Why do we always see the same side of the Moon from Earth?": (None, ["It does not spin at all, it only orbits", "The far side is always dark and never lit", "Earth blocks the view of the other side"]),
+"What is a comet's coma?": (None, ["A ring of small rocks around the comet's tail", "The solid icy and dusty center of the comet", "A big crater on the comet's surface"]),
+}

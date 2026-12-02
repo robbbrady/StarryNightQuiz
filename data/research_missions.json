@@ -1,0 +1,522 @@
+[
+ {
+  "category": "Space Missions",
+  "topic": "Moon missions",
+  "question": "Which mission carried the first humans to walk on the Moon in 1969?",
+  "choices": [
+   "Apollo 11",
+   "Apollo 13",
+   "Artemis I",
+   "Voyager 1"
+  ],
+  "explanation": "Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon on July 20, 1969. Artemis I flew around the Moon in 2022 with no crew.",
+  "url": "https://www.nasa.gov/mission/apollo-11/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "Which pair of spacecraft launched in 1977 carries gold-plated records of Earth's sounds and music?",
+  "choices": [
+   "Voyager 1 and 2",
+   "Pioneer 10 and 11",
+   "Viking 1 and 2",
+   "Mariner 9 and 10"
+  ],
+  "explanation": "The Voyager spacecraft each carry a Golden Record meant to show life on Earth to anyone who finds it. The Pioneer probes carried metal plaques instead.",
+  "url": "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Mars rovers & landers",
+  "question": "Which small rover became the first to drive on Mars after landing with Mars Pathfinder in 1997?",
+  "choices": [
+   "Sojourner",
+   "Spirit",
+   "Curiosity",
+   "Perseverance"
+  ],
+  "explanation": "Sojourner was about the size of a microwave oven and was the first wheeled vehicle to operate on Mars. Spirit, Curiosity, and Perseverance came later.",
+  "url": "https://www.nasa.gov/image-feature/nasas-first-rover-on-the-red-planet/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Mars rovers & landers",
+  "question": "Which small helicopter made the first powered, controlled flight on another planet?",
+  "choices": [
+   "Ingenuity",
+   "Sojourner",
+   "Dragonfly",
+   "Opportunity"
+  ],
+  "explanation": "Ingenuity flew on Mars on April 19, 2021, after riding there on the Perseverance rover. Sojourner and Opportunity were rovers that drove, not flew.",
+  "url": "https://www.jpl.nasa.gov/news/nasas-ingenuity-mars-helicopter-succeeds-in-historic-first-flight/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "Which NASA and ESA mission to Saturn carried the Huygens probe that landed on the moon Titan in 2005?",
+  "choices": [
+   "Cassini-Huygens",
+   "Galileo",
+   "Juno",
+   "Voyager 2"
+  ],
+  "explanation": "Cassini carried the ESA-built Huygens probe to Saturn, and Huygens parachuted down to Titan on January 14, 2005. Galileo and Juno went to Jupiter, not Saturn.",
+  "url": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/The_Huygens_landing_br_one_year_on"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "Which NASA spacecraft crashed into an asteroid moon on purpose to test a way to protect Earth?",
+  "choices": [
+   "DART",
+   "Lucy",
+   "Dawn",
+   "Psyche"
+  ],
+  "explanation": "DART hit the small asteroid moon Dimorphos in 2022 to see if a spacecraft could nudge an asteroid's path. Lucy, Dawn, and Psyche study asteroids but do not hit them.",
+  "url": "https://www.nasa.gov/missions/dart/nasas-dart-mission-changed-orbit-of-asteroid-didymos-around-sun"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "Which mission scooped up rocks and dust from the asteroid Bennu and brought them to Earth in 2023?",
+  "choices": [
+   "OSIRIS-REx",
+   "Hayabusa2",
+   "Rosetta",
+   "New Horizons"
+  ],
+  "explanation": "OSIRIS-REx collected the sample in 2020 and dropped it to Earth in Utah on September 24, 2023. Hayabusa2 (Japan) brought samples from a different asteroid, Ryugu.",
+  "url": "https://science.nasa.gov/mission/osiris-rex/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "Which mission was the first spacecraft to orbit two different bodies, the asteroid Vesta and the dwarf planet Ceres?",
+  "choices": [
+   "Dawn",
+   "Rosetta",
+   "Galileo",
+   "Magellan"
+  ],
+  "explanation": "Dawn used ion engines to orbit Vesta (2011) and then Ceres (2015). Rosetta orbited a comet instead.",
+  "url": "https://www.jpl.nasa.gov/missions/dawn/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "Which ESA mission carried a lander called Philae that made the first landing on a comet?",
+  "choices": [
+   "Rosetta",
+   "Dawn",
+   "Hayabusa2",
+   "Lucy"
+  ],
+  "explanation": "Rosetta's lander Philae touched down on Comet 67P on November 12, 2014. Hayabusa2 visited an asteroid, not a comet.",
+  "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Touchdown!_Rosetta_s_Philae_probe_lands_on_comet"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "Which mission flew past the dwarf planet Pluto in July 2015?",
+  "choices": [
+   "New Horizons",
+   "Voyager 2",
+   "Cassini",
+   "Juno"
+  ],
+  "explanation": "New Horizons made its closest approach to Pluto on July 14, 2015. Voyager 2 visited Uranus and Neptune but never went near Pluto.",
+  "url": "https://science.nasa.gov/blogs/new-horizons/2016/04/22/pluto-flyby-the-story-of-a-lifetime/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Sun & inner planets",
+  "question": "Which spacecraft became the first to go into orbit around Mercury in 2011?",
+  "choices": [
+   "MESSENGER",
+   "Mariner 10",
+   "Magellan",
+   "Parker Solar Probe"
+  ],
+  "explanation": "MESSENGER began orbiting Mercury on March 17, 2011. Mariner 10 only flew past Mercury in the 1970s and never orbited it.",
+  "url": "https://science.nasa.gov/mission/messenger/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Sun & inner planets",
+  "question": "Which spacecraft used radar to see through Venus's thick clouds and map its surface?",
+  "choices": [
+   "Magellan",
+   "MESSENGER",
+   "Mariner 10",
+   "Pioneer 11"
+  ],
+  "explanation": "Magellan's radar mapped about 98 percent of Venus in the early 1990s. Cameras cannot see Venus's surface through the clouds, so radar was needed.",
+  "url": "https://nssdc.gsfc.nasa.gov/planetary/magellan.html"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Sun & inner planets",
+  "question": "Which spacecraft has flown through the Sun's outer atmosphere, the corona, closer than any spacecraft before it?",
+  "choices": [
+   "Parker Solar Probe",
+   "SOHO",
+   "Hubble",
+   "Dawn"
+  ],
+  "explanation": "Parker Solar Probe passed about 3.8 million miles above the Sun's surface in December 2024. SOHO watches the Sun from far away.",
+  "url": "https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Telescopes",
+  "question": "Which space telescope has a main mirror made of 18 gold-coated hexagon-shaped pieces?",
+  "choices": [
+   "James Webb Space Telescope",
+   "Hubble Space Telescope",
+   "Kepler",
+   "TESS"
+  ],
+  "explanation": "Webb's mirror segments are beryllium coated with gold to collect faint infrared light. Hubble has a single round mirror.",
+  "url": "https://science.nasa.gov/mission/webb/fact-sheet/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "Which Japanese mission brought samples from the asteroid Ryugu back to Earth in December 2020?",
+  "choices": [
+   "Hayabusa2",
+   "OSIRIS-REx",
+   "Chandrayaan-3",
+   "Dawn"
+  ],
+  "explanation": "Hayabusa2's sample capsule landed in Australia on December 6, 2020. OSIRIS-REx is a NASA mission that visited the asteroid Bennu.",
+  "url": "https://global.jaxa.jp/projects/sas/hayabusa2/index.html"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Mars rovers & landers",
+  "question": "What did the Viking landers find when their experiments looked for life in Martian soil?",
+  "choices": [
+   "Odd chemical activity but no clear sign of life",
+   "Tiny living microbes growing happily in the dirt",
+   "Fossils of large ancient sea creatures in rocks",
+   "Green plants growing beside both landing sites"
+  ],
+  "explanation": "The two Viking landers (1976) ran three biology experiments and found puzzling chemistry but no clear evidence of living things.",
+  "url": "https://www.jpl.nasa.gov/news/viking-search-of-martian-life-completed/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Mars rovers & landers",
+  "question": "What important discovery did the Spirit and Opportunity rovers make about Mars?",
+  "choices": [
+   "Liquid water once existed there long ago",
+   "Cities built by Martian life",
+   "Thick oceans covering Mars today",
+   "Active volcanoes erupting near the landing sites"
+  ],
+  "explanation": "Both rovers (landed 2004) found minerals and rocks that formed in water, showing Mars was once wetter. Mars's surface is cold and dry today.",
+  "url": "https://www.nasa.gov/missions/mer/nasa-celebrates-decade-of-mars-exploration-by-spirit-opportunity/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Mars rovers & landers",
+  "question": "What did Curiosity find about Gale Crater on Mars?",
+  "choices": [
+   "It once held a lake with life's ingredients",
+   "It is full of living bacteria in the rocks",
+   "It is a frozen sea of pure water ice today",
+   "It was carved out by one huge volcano"
+  ],
+  "explanation": "Curiosity found rocks from an ancient lake with the chemical ingredients needed for life. It did not find life itself.",
+  "url": "https://astrobiology.nasa.gov/news/ancient-lake-on-mars-was-hospitable-enough-to-support-life/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "What surprising thing did Cassini find coming from Saturn's moon Enceladus?",
+  "choices": [
+   "Geysers of ice and water vapor",
+   "Giant rivers of glowing hot lava",
+   "Thick green forests along its rings",
+   "Cities of artificial lights at night"
+  ],
+  "explanation": "Cassini saw plumes spraying from Enceladus's southern region, hinting at a hidden salty ocean under the ice. Io is the moon known for volcanoes.",
+  "url": "https://science.nasa.gov/mission/cassini/about-the-mission"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "What was Galileo the first spacecraft to do at Jupiter?",
+  "choices": [
+   "Go into orbit around it",
+   "Land on its surface",
+   "Fly past it quickly",
+   "Discover its rings"
+  ],
+  "explanation": "Galileo orbited Jupiter starting in 1995 and sent a probe into its atmosphere. Earlier spacecraft such as Pioneer 10 only flew past.",
+  "url": "https://science.nasa.gov/mission/galileo/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Sun & inner planets",
+  "question": "What did MESSENGER discover in shadowed craters near Mercury's poles?",
+  "choices": [
+   "Water ice",
+   "Green moss",
+   "Rivers of liquid water",
+   "Gold coins"
+  ],
+  "explanation": "Even though Mercury is close to the Sun, craters near its poles never see sunlight and stay cold enough to keep ice.",
+  "url": "https://www.nasa.gov/image-article/water-ice-mercury/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Sun & inner planets",
+  "question": "What was special about how Mariner 10 traveled to Mercury in 1974?",
+  "choices": [
+   "It used Venus's gravity to change course",
+   "It rode to Mercury on the back of a comet",
+   "It was first launched from the Moon's surface",
+   "It orbited the Sun backwards the whole way"
+  ],
+  "explanation": "Mariner 10 was the first spacecraft to use one planet's gravity (Venus) as a slingshot to reach another planet.",
+  "url": "https://www.nasa.gov/image-article/mariner-10-first-mission-use-an-interplanetary-gravity-assist/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "What did scientists learn about the asteroid Ryugu from Hayabusa2's samples?",
+  "choices": [
+   "It is rich in water and carbon-based matter",
+   "It is a solid ball of shiny pure gold",
+   "It is hollow and made out of clear glass",
+   "It is covered in a thick layer of ice"
+  ],
+  "explanation": "Ryugu is a dark, primitive asteroid whose rocks contain water and organic matter, which helps scientists study the early solar system.",
+  "url": "https://www.isas.jaxa.jp/en/topics/002893.html"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Sun & inner planets",
+  "question": "What unexpected thing has the SOHO solar observatory become famous for finding?",
+  "choices": [
+   "More than 5,000 comets",
+   "New planets near Venus",
+   "Life on the Sun",
+   "Rings around Mars"
+  ],
+  "explanation": "SOHO was built to watch the Sun, but its coronagraph also spots comets flying close to it, often found by volunteer comet hunters.",
+  "url": "https://science.nasa.gov/science-research/heliophysics/esa-nasa-solar-observatory-discovers-its-5000th-comet/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Telescopes",
+  "question": "What did the Kepler space telescope find thousands of?",
+  "choices": [
+   "Planets around other stars",
+   "New moons around Mars",
+   "Comets near the Sun",
+   "Black holes inside Earth"
+  ],
+  "explanation": "Kepler watched for tiny dips in starlight as planets passed in front of stars. TESS later continued the hunt across more of the sky.",
+  "url": "https://www.nasa.gov/reference/the-transiting-exoplanet-survey-satellite/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "What milestone did Voyager 1 reach in August 2012?",
+  "choices": [
+   "It entered interstellar space",
+   "It landed on Saturn's moon Titan",
+   "It flew past Pluto and Charon",
+   "It came back home to Earth"
+  ],
+  "explanation": "Voyager 1 crossed the heliopause, the edge of the Sun's bubble, and began traveling between the stars.",
+  "url": "https://science.nasa.gov/mission/voyager/voyager-1/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "What was Pioneer 10 the first spacecraft to do in the early 1970s?",
+  "choices": [
+   "Cross the asteroid belt",
+   "Land on Mars",
+   "Orbit Mercury",
+   "Visit Uranus"
+  ],
+  "explanation": "Pioneer 10 went through the asteroid belt and then made the first close-up study of Jupiter, showing the belt could be crossed safely.",
+  "url": "https://www.nasa.gov/image-article/45-years-ago-pioneer-10-became-first-spacecraft-pass-through-asteroid-belt/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "What famous bright feature did New Horizons reveal on Pluto's surface?",
+  "choices": [
+   "A giant heart-shaped region",
+   "A ring of tall active volcanoes",
+   "A huge blue ocean of water",
+   "A set of long straight canals"
+  ],
+  "explanation": "The bright heart, named Tombaugh Regio, is about 1,000 miles across and made of nitrogen, carbon monoxide, and methane ices.",
+  "url": "https://science.nasa.gov/blogs/new-horizons/2016/04/22/pluto-flyby-the-story-of-a-lifetime/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "How did the Cassini mission end in September 2017?",
+  "choices": [
+   "It plunged into Saturn's atmosphere on purpose",
+   "It landed softly on the moon Titan",
+   "It left the solar system for the stars",
+   "It crashed into the moon Enceladus"
+  ],
+  "explanation": "Cassini was sent into Saturn so it could not crash into moons like Enceladus that might hold life.",
+  "url": "https://science.nasa.gov/mission/cassini/about-the-mission"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "Which planet was Pioneer 11 the first spacecraft to visit in 1979?",
+  "choices": [
+   "Saturn",
+   "Uranus",
+   "Neptune",
+   "Mars"
+  ],
+  "explanation": "Pioneer 11 flew past Saturn, its rings, and its moons. Voyager 2 later became the only spacecraft to visit Uranus and Neptune.",
+  "url": "https://science.nasa.gov/missions/pioneer/pioneer-11/10-things-about-pioneer-spacecraft/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "Which two planets are the only ones visited by Voyager 2 and no other spacecraft?",
+  "choices": [
+   "Uranus and Neptune",
+   "Jupiter and Saturn",
+   "Venus and Mars",
+   "Mercury and Pluto"
+  ],
+  "explanation": "Voyager 2 flew past Uranus in 1986 and Neptune in 1989, and no other spacecraft has visited either one.",
+  "url": "https://www.jpl.nasa.gov/missions/voyager-2/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "Which planet does the Juno spacecraft orbit, passing over its poles?",
+  "choices": [
+   "Jupiter",
+   "Saturn",
+   "Neptune",
+   "Mars"
+  ],
+  "explanation": "Juno launched in 2011 and entered Jupiter's polar orbit on July 4, 2016. It studies the giant planet's inside, clouds, and magnetic field.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-juno/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Mars rovers & landers",
+  "question": "What does the HiRISE camera on the Mars Reconnaissance Orbiter do?",
+  "choices": [
+   "Takes very sharp pictures of Mars from orbit",
+   "Drills into rock to collect samples on the ground",
+   "Listens for marsquakes beneath the surface",
+   "Flies through the Martian air like a helicopter"
+  ],
+  "explanation": "HiRISE can see features about 3 feet (1 meter) wide from orbit and helps choose safe landing sites.",
+  "url": "https://mars.nasa.gov/mro/mission/instruments/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "The Lucy spacecraft is traveling to study which group of asteroids?",
+  "choices": [
+   "Jupiter Trojans, which share Jupiter's orbit",
+   "Kuiper Belt objects out beyond Neptune",
+   "Asteroids that circle inside Mercury's orbit",
+   "Comets from the faraway Oort Cloud"
+  ],
+  "explanation": "Lucy launched in 2021 and will visit Trojan asteroids that travel ahead of and behind Jupiter. NASA lists the flybys from 2027 to 2033.",
+  "url": "https://science.nasa.gov/missions/lucy/nasas-lucy-spacecraft-preparing-for-its-first-asteroid-flyby/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Small-body missions",
+  "question": "The Psyche spacecraft is headed to an asteroid thought to be made mostly of what?",
+  "choices": [
+   "Metal, maybe part of an old planet's core",
+   "Ice left over from a very old comet",
+   "Soft dust and fine sand all the way through",
+   "Solid rock mixed with large pockets of gas"
+  ],
+  "explanation": "Psyche launched in October 2023, and NASA says it should reach the asteroid in August 2029. The asteroid is 30 to 60 percent metal.",
+  "url": "https://science.nasa.gov/mission/psyche/mission-overview/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Outer planet probes",
+  "question": "Europa Clipper is traveling to Jupiter to study what?",
+  "choices": [
+   "Europa, a moon that may have a salty ocean",
+   "Io, a moon covered in erupting volcanoes",
+   "Titan, a moon wrapped in thick orange haze",
+   "Jupiter's Great Red Spot storm up close"
+  ],
+  "explanation": "Europa Clipper launched in October 2024 and, as of December 2026, NASA expects it to reach Jupiter in April 2030. Titan orbits Saturn.",
+  "url": "https://science.nasa.gov/mission/europa-clipper/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Moon missions",
+  "question": "What did the four Artemis II astronauts do in April 2026?",
+  "choices": [
+   "Flew around the Moon and came home",
+   "Landed near the Moon's south pole",
+   "Built a small base on the Moon",
+   "Orbited Mars for ten days and returned"
+  ],
+  "explanation": "Artemis II sent Reid Wiseman, Victor Glover, Christina Koch, and Jeremy Hansen around the Moon, splashing down on April 10, 2026. It was not a landing.",
+  "url": "https://www.nasa.gov/gallery/artemis-ii-splashdown-and-return/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Telescopes",
+  "question": "In which year was the Hubble Space Telescope launched into orbit?",
+  "choices": [
+   "1990",
+   "1969",
+   "1999",
+   "2021"
+  ],
+  "explanation": "Hubble launched on the Space Shuttle Discovery on April 24, 1990. The James Webb Space Telescope came much later, in 2021.",
+  "url": "https://science.nasa.gov/mission/hubble/observatory/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Space stations",
+  "question": "In which year did astronauts begin living on the International Space Station without a break?",
+  "choices": [
+   "2000",
+   "1975",
+   "1986",
+   "2011"
+  ],
+  "explanation": "Crews have lived aboard the ISS since November 2000, and NASA says it plans to keep operating the station through 2030.",
+  "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+ },
+ {
+  "category": "Space Missions",
+  "topic": "Moon missions",
+  "question": "Chandrayaan-3, which landed near the Moon's south pole in August 2023, was launched by which country?",
+  "choices": [
+   "India",
+   "Japan",
+   "Canada",
+   "France"
+  ],
+  "explanation": "India's ISRO landed Chandrayaan-3 on August 23, 2023, making India the fourth country to land on the Moon.",
+  "url": "https://science.nasa.gov/mission/chandrayaan-3/"
+ }
+]
